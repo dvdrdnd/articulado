@@ -1,0 +1,17 @@
+# Articulado
+
+> Tests de oposiciones por ley, con preguntas propias redactadas a partir del texto vigente de cada norma (BOE), repasos espaciados y simulacros con penalización. Web en español.
+
+## Secciones
+
+- [auxiliar-administrativo-estado](https://dvdrdnd.github.io/articulado/auxiliar-administrativo-estado/): Test Auxiliar Administrativo del Estado 2026: legislación del temario con repasos espaciados.
+- [constitucion](https://dvdrdnd.github.io/articulado/constitucion/): Test de la Constitución Española para oposiciones, por temas y con soluciones.
+- [ley-39-2015](https://dvdrdnd.github.io/articulado/ley-39-2015/): Test de la Ley 39/2015 del Procedimiento Administrativo Común, por temas y con soluciones.
+- [novedades](https://dvdrdnd.github.io/articulado/novedades/): Cambios recientes en las leyes que entran en oposiciones.
+- [app](https://dvdrdnd.github.io/articulado/app/): App de repaso: preguntas tipo test con repetición espaciada y simulacros con penalización.
+- [legal](https://dvdrdnd.github.io/articulado/legal/): Aviso legal, condiciones y privacidad.
+
+## Notas
+
+- Las preguntas son propias, no copiadas de exámenes oficiales; cada una cita el artículo de la ley en que se basa.
+- Mapa del sitio: https://dvdrdnd.github.io/articulado/sitemap.xml
