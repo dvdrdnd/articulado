@@ -21,4 +21,5 @@ jobs:
         if: steps.v.outputs.cambios != '0' || steps.v.outputs.errores == '1'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh issue create --title "Vigía del BOE: revisar preguntas ($(date +%F))" --body-file vigia-resumen.md
+        run: |
+          gh issue create --title "Vigía del BOE: revisar preguntas ($(date +%F))" --body-file vigia-resumen.md
