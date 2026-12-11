@@ -15,6 +15,7 @@ const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const barajar = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
 const coma = (x, d=1) => x.toLocaleString('es-ES', {minimumFractionDigits:d, maximumFractionDigits:d});
 const tema = p => `${p.ley}:${p.tema}`;
+const baseLegal = p => p.fuente.articulo ? `<p class="fuente">Base legal: <a href="${p.fuente.url}" target="_blank" rel="noopener">artículo ${esc(p.fuente.articulo)} de la ${esc(p.fuente.norma)}</a></p>` : '<p class="fuente">Respuesta calculada y comprobada por código.</p>';
 
 // Probabilidad de acertar el día del examen (o mañana si no hay fecha). Mezcla la curva de olvido de FSRS con tu historial
 // en esa pregunta: justo después de repasar FSRS da 100 % incluso a lo que acabas de fallar, y eso inflaría la nota.
@@ -107,7 +108,7 @@ function pantallaExamen() {
     <div class="ex-ops" role="radiogroup">${p.opciones.map((o,k)=>{
       const cls = fin ? (k===p.correcta?'ok':(k===m?'mal':'')) : (k===m?'sel':'');
       return `<button class="ex-op ${cls}" role="radio" aria-checked="${k===m}" data-k="${k}" ${fin?'disabled':''}><span class="ex-letra">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;}).join('')}</div>
-    ${!fin ? '<p class="nota">Pulsa otra vez tu respuesta para dejarla en blanco. En blanco no resta.</p>' : `<div class="ex-expl"><p>${m==null?'<b>En blanco.</b> ':''}${esc(p.explicacion)}</p><p class="fuente">Base legal: <a href="${p.fuente.url}" target="_blank" rel="noopener">artículo ${esc(p.fuente.articulo)} de la ${esc(p.fuente.norma)}</a></p></div>`}
+    ${!fin ? '<p class="nota">Pulsa otra vez tu respuesta para dejarla en blanco. En blanco no resta.</p>' : `<div class="ex-expl"><p>${m==null?'<b>En blanco.</b> ':''}${esc(p.explicacion)}</p>${baseLegal(p)}</div>`}
     <div class="ex-nav"><button class="secundario" id="ant" aria-label="Anterior" ${s.i===0?'disabled':''}>←</button><button class="secundario" id="sig">Siguiente →</button>${fin ? '<button class="principal" id="salir">Volver al inicio</button>' : '<button class="principal" id="finalizar">Entregar</button>'}</div>
   </div></div>
   <nav class="ex-rejilla" aria-label="Preguntas">${s.cola.map((_,k)=>`<button class="ex-num ${estadoNum(k)} ${k===s.i?'actual':''}" data-i="${k}">${String(k+1).padStart(2,'0')}</button>`).join('')}</nav>
@@ -150,7 +151,7 @@ function responder(p, o, boton) {
   document.querySelectorAll('.opcion').forEach(b => { b.disabled = true; if (+b.dataset.o === p.correcta) b.classList.add('ok'); });
   if (!bien) boton.classList.add('mal');
   $('#resultado').innerHTML = `<p class="${bien?'txt-ok':'txt-mal'}">${bien?'Correcto':'Incorrecto'}</p><p>${esc(p.explicacion)}</p>
-    <p class="fuente">Base legal: <a href="${p.fuente.url}" target="_blank" rel="noopener">artículo ${esc(p.fuente.articulo)} de la ${esc(p.fuente.norma)}</a></p>
+    ${baseLegal(p)}
     <button class="principal" id="sig">Siguiente</button>`;
   $('#sig').focus(); $('#sig').onclick = () => { sesion.i++; mostrar(); };
 }

@@ -1,5 +1,5 @@
 // Articulado funciona sin conexión: guarda la app al instalarla y actualiza el banco de preguntas cuando hay red.
-const VERSION = 'articulado-v1';
+const VERSION = 'articulado-v2';
 const BASE = ['./', 'index.html', 'app.js', 'fsrs.js', 'estilo.css', 'banco.json', 'manifest.webmanifest',
   'fuentes/public-sans-latin-400-normal.woff2', 'fuentes/public-sans-latin-700-normal.woff2', 'fuentes/public-sans-latin-800-normal.woff2',
   'iconos/icono-192.png', 'iconos/icono-512.png'];
