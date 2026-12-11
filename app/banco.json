@@ -1,0 +1,5314 @@
+{
+ "actualizado": "2026-12-08",
+ "leyes": {
+  "ce": {
+   "nombre": "Constitución Española",
+   "id": "BOE-A-1978-31229",
+   "leido": "2026-12-08",
+   "temas": {
+    "preliminar": "Título preliminar",
+    "derechos": "Derechos y deberes fundamentales",
+    "principios": "Principios rectores y garantías",
+    "corona": "La Corona",
+    "cortes": "Las Cortes Generales",
+    "gobierno": "Gobierno, Administración y estados excepcionales",
+    "judicial": "El Poder Judicial",
+    "economia": "Economía y Hacienda",
+    "territorial": "Organización territorial",
+    "tc": "Tribunal Constitucional",
+    "reforma": "Reforma constitucional"
+   }
+  },
+  "l39": {
+   "nombre": "Ley 39/2015, del Procedimiento Administrativo Común",
+   "id": "BOE-A-2015-10565",
+   "leido": "2026-12-08",
+   "temas": {
+    "general": "Interesados y representación",
+    "actividad": "Registros, plazos y silencio administrativo",
+    "actos": "Actos administrativos, notificación y nulidad",
+    "procedimiento": "Iniciación, instrucción y terminación",
+    "revision": "Revisión de oficio y recursos",
+    "normas": "Iniciativa legislativa y potestad reglamentaria"
+   }
+  }
+ },
+ "oposiciones": {
+  "auxiliar-administrativo-estado": {
+   "nombre": "Auxiliar Administrativo del Estado",
+   "leyes": [
+    "ce",
+    "l39"
+   ],
+   "examen": {
+    "preguntas": 30,
+    "minutos": 30,
+    "opciones": 4,
+    "penalizacion": 0.3333333333333333,
+    "aprobado": 5.0
+   }
+  }
+ },
+ "preguntas": [
+  {
+   "id": "ce-lote1-001",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "¿Cuál de los siguientes NO es uno de los valores superiores del ordenamiento jurídico según el artículo 1.1?",
+   "opciones": [
+    "La seguridad jurídica",
+    "La libertad",
+    "La igualdad",
+    "El pluralismo político"
+   ],
+   "correcta": 0,
+   "explicacion": "Los valores superiores son la libertad, la justicia, la igualdad y el pluralismo político. La seguridad jurídica es un principio del artículo 9.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1"
+   }
+  },
+  {
+   "id": "ce-lote1-002",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "La soberanía nacional reside…",
+   "opciones": [
+    "en las Cortes Generales",
+    "en el pueblo español",
+    "en el Rey",
+    "en la Nación y las nacionalidades"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 1.2: la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1"
+   }
+  },
+  {
+   "id": "ce-lote1-003",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "La forma política del Estado español es…",
+   "opciones": [
+    "la Monarquía parlamentaria",
+    "la Monarquía constitucional",
+    "el Estado de las Autonomías",
+    "la Monarquía hereditaria"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 1.3: la forma política del Estado español es la Monarquía parlamentaria.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a1"
+   }
+  },
+  {
+   "id": "ce-lote1-004",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "Según el artículo 2, la Constitución reconoce y garantiza el derecho a la autonomía de…",
+   "opciones": [
+    "las provincias y los municipios",
+    "los pueblos de España",
+    "las Comunidades y Ciudades Autónomas",
+    "las nacionalidades y regiones"
+   ],
+   "correcta": 3,
+   "explicacion": "La Constitución reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran y la solidaridad entre todas ellas.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a2"
+   }
+  },
+  {
+   "id": "ce-lote1-005",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "Respecto al castellano, todos los españoles tienen…",
+   "opciones": [
+    "el deber de usarlo en la Administración",
+    "el derecho a conocerlo",
+    "el deber de usarlo y el derecho de conocerlo",
+    "el derecho a usarlo y el deber de conocerlo"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 3.1: todos los españoles tienen el deber de conocerla y el derecho a usarla.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a3"
+   }
+  },
+  {
+   "id": "ce-lote1-006",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "En la bandera de España, la franja amarilla es…",
+   "opciones": [
+    "de igual anchura que las rojas",
+    "de doble anchura que cada una de las rojas",
+    "de triple anchura que cada una de las rojas",
+    "la mitad de ancha que las rojas"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 4.1: tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a4"
+   }
+  },
+  {
+   "id": "ce-lote1-007",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "¿Qué dice la Constitución sobre la capital del Estado?",
+   "opciones": [
+    "Que la fijará una ley orgánica",
+    "Que es la ciudad de Madrid y su área metropolitana",
+    "Que es la villa de Madrid",
+    "No dice nada"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 5: la capital del Estado es la villa de Madrid.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a5"
+   }
+  },
+  {
+   "id": "ce-lote1-008",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "Según el artículo 6, la estructura interna y el funcionamiento de los partidos políticos deberán ser…",
+   "opciones": [
+    "democráticos",
+    "transparentes",
+    "públicos y auditados",
+    "plurales"
+   ],
+   "correcta": 0,
+   "explicacion": "Su estructura interna y funcionamiento deberán ser democráticos.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a6"
+   }
+  },
+  {
+   "id": "ce-lote1-009",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "El artículo 7 se refiere a…",
+   "opciones": [
+    "los partidos políticos",
+    "los colegios profesionales",
+    "las Fuerzas Armadas",
+    "los sindicatos de trabajadores y las asociaciones empresariales"
+   ],
+   "correcta": 3,
+   "explicacion": "Los sindicatos de trabajadores y las asociaciones empresariales contribuyen a la defensa y promoción de los intereses económicos y sociales que les son propios.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "7",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a7"
+   }
+  },
+  {
+   "id": "ce-lote1-010",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "Según el texto del artículo 8.1, las Fuerzas Armadas están constituidas por…",
+   "opciones": [
+    "el Ejército de Tierra, la Armada, el Ejército del Aire y la Guardia Civil",
+    "el Ejército y la Guardia Civil",
+    "el Ejército de Tierra, la Marina y la Aviación",
+    "el Ejército de Tierra, la Armada y el Ejército del Aire"
+   ],
+   "correcta": 3,
+   "explicacion": "El artículo 8.1 nombra el Ejército de Tierra, la Armada y el Ejército del Aire. La Guardia Civil no forma parte de ellas según este artículo.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "8",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8"
+   }
+  },
+  {
+   "id": "ce-lote1-011",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "¿Qué tipo de ley regula las bases de la organización militar según el artículo 8.2?",
+   "opciones": [
+    "Una ley ordinaria",
+    "Un real decreto",
+    "Una ley orgánica",
+    "Una ley de bases"
+   ],
+   "correcta": 2,
+   "explicacion": "Una ley orgánica regulará las bases de la organización militar conforme a los principios de la Constitución.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "8",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a8"
+   }
+  },
+  {
+   "id": "ce-lote1-012",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "¿Cuál de estos principios NO aparece en el artículo 9.3?",
+   "opciones": [
+    "La jerarquía normativa",
+    "La publicidad de las normas",
+    "La interdicción de la arbitrariedad de los poderes públicos",
+    "La eficacia"
+   ],
+   "correcta": 3,
+   "explicacion": "El artículo 9.3 garantiza legalidad, jerarquía normativa, publicidad, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad. La eficacia es un principio de la Administración (art. 103.1).",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9"
+   }
+  },
+  {
+   "id": "ce-lote1-013",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "Corresponde a los poderes públicos promover las condiciones para que la libertad y la igualdad sean…",
+   "opciones": [
+    "plenas y universales",
+    "reales y efectivas",
+    "justas y equitativas",
+    "formales y materiales"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 9.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9"
+   }
+  },
+  {
+   "id": "ce-lote1-014",
+   "ley": "ce",
+   "tema": "preliminar",
+   "enunciado": "La Constitución garantiza la irretroactividad de…",
+   "opciones": [
+    "todas las leyes",
+    "las disposiciones sancionadoras no favorables o restrictivas de derechos individuales",
+    "las leyes tributarias",
+    "las normas reglamentarias"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 9.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a9"
+   }
+  },
+  {
+   "id": "ce-lote1-015",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Según el artículo 10.1, la dignidad de la persona y los derechos que le son inherentes son fundamento…",
+   "opciones": [
+    "del Estado de Derecho",
+    "de la soberanía nacional",
+    "de la convivencia democrática",
+    "del orden político y de la paz social"
+   ],
+   "correcta": 3,
+   "explicacion": "Son fundamento del orden político y de la paz social.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10"
+   }
+  },
+  {
+   "id": "ce-lote1-016",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Las normas sobre derechos fundamentales se interpretarán de conformidad con…",
+   "opciones": [
+    "la Carta de las Naciones Unidas",
+    "el Convenio Europeo de Derechos Humanos exclusivamente",
+    "la Declaración Universal de Derechos Humanos y los tratados ratificados por España",
+    "la jurisprudencia del Tribunal Supremo"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 10.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a10"
+   }
+  },
+  {
+   "id": "ce-lote1-017",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Según el artículo 11.2, ningún español de origen podrá ser…",
+   "opciones": [
+    "extraditado",
+    "privado de su nacionalidad",
+    "obligado a tener doble nacionalidad",
+    "expulsado de una Comunidad Autónoma"
+   ],
+   "correcta": 1,
+   "explicacion": "Ningún español de origen podrá ser privado de su nacionalidad.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11"
+   }
+  },
+  {
+   "id": "ce-lote1-018",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El Estado podrá concertar tratados de doble nacionalidad con…",
+   "opciones": [
+    "cualquier Estado de la Unión Europea",
+    "cualquier país con reciprocidad",
+    "solo con Portugal y Andorra",
+    "los países iberoamericanos o con los que hayan tenido o tengan una particular vinculación con España"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 11.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a11"
+   }
+  },
+  {
+   "id": "ce-lote1-019",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿A qué edad son mayores de edad los españoles según la Constitución?",
+   "opciones": [
+    "16 años",
+    "21 años",
+    "18 años",
+    "Lo fija el Código Civil sin mención constitucional"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 12: los españoles son mayores de edad a los dieciocho años.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "12",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a12"
+   }
+  },
+  {
+   "id": "ce-lote1-020",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué derecho del artículo 23 pueden ejercer los extranjeros en las elecciones municipales, con criterios de reciprocidad?",
+   "opciones": [
+    "El sufragio activo y pasivo",
+    "Solo el sufragio activo",
+    "Ninguno",
+    "Solo el sufragio pasivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 13.2, tras la reforma de 1992: sufragio activo y pasivo en las elecciones municipales, atendiendo a criterios de reciprocidad.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13"
+   }
+  },
+  {
+   "id": "ce-lote1-021",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿En qué año se reformó el artículo 13.2 para permitir el sufragio pasivo de extranjeros en elecciones municipales?",
+   "opciones": [
+    "1992",
+    "1985",
+    "2011",
+    "2024"
+   ],
+   "correcta": 0,
+   "explicacion": "Reforma de 27 de agosto de 1992, la primera de la Constitución, por el Tratado de Maastricht.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13"
+   }
+  },
+  {
+   "id": "ce-lote1-022",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "La extradición NO se concederá por…",
+   "opciones": [
+    "delitos políticos, sin considerar como tales los actos de terrorismo",
+    "delitos de terrorismo",
+    "delitos con pena inferior a un año",
+    "delitos cometidos en el extranjero"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 13.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a13"
+   }
+  },
+  {
+   "id": "ce-lote1-023",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Cuál de estas circunstancias NO menciona expresamente el artículo 14?",
+   "opciones": [
+    "Edad",
+    "Nacimiento",
+    "Raza",
+    "Opinión"
+   ],
+   "correcta": 0,
+   "explicacion": "Menciona nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social. La edad cabe en esa cláusula final, pero no se nombra.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a14"
+   }
+  },
+  {
+   "id": "ce-lote1-024",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Según el texto del artículo 15, la pena de muerte queda abolida…",
+   "opciones": [
+    "sin excepción",
+    "salvo para delitos de terrorismo",
+    "salvo en estado de sitio",
+    "salvo lo que puedan disponer las leyes penales militares para tiempos de guerra"
+   ],
+   "correcta": 3,
+   "explicacion": "Es lo que dice el artículo 15. La excepción se suprimió después por ley orgánica, pero el texto constitucional no ha cambiado.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "15",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a15"
+   }
+  },
+  {
+   "id": "ce-lote1-025",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Según el artículo 16.3…",
+   "opciones": [
+    "ninguna confesión tendrá carácter estatal",
+    "la religión católica es la oficial del Estado",
+    "el Estado es laico y no coopera con ninguna confesión",
+    "las confesiones se registran en el Ministerio de Justicia"
+   ],
+   "correcta": 0,
+   "explicacion": "Ninguna confesión tendrá carácter estatal; los poderes públicos mantendrán relaciones de cooperación con la Iglesia Católica y las demás confesiones.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "16",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16"
+   }
+  },
+  {
+   "id": "ce-lote1-026",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Nadie podrá ser obligado a declarar sobre…",
+   "opciones": [
+    "su patrimonio",
+    "su domicilio",
+    "su ideología, religión o creencias",
+    "su estado civil"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 16.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "16",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a16"
+   }
+  },
+  {
+   "id": "ce-lote1-027",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "La detención preventiva no podrá durar, como máximo, más de…",
+   "opciones": [
+    "24 horas",
+    "72 horas",
+    "48 horas",
+    "5 días"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 17.2: plazo máximo de setenta y dos horas; después, libertad o disposición de la autoridad judicial.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17"
+   }
+  },
+  {
+   "id": "ce-lote1-028",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué procedimiento regula la ley para la inmediata puesta a disposición judicial de toda persona detenida ilegalmente?",
+   "opciones": [
+    "El recurso de amparo",
+    "La cuestión de inconstitucionalidad",
+    "El recurso de súplica",
+    "El «habeas corpus»"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 17.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a17"
+   }
+  },
+  {
+   "id": "ce-lote1-029",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿En qué caso se puede entrar en un domicilio sin consentimiento del titular ni resolución judicial?",
+   "opciones": [
+    "En caso de flagrante delito",
+    "Por orden del alcalde",
+    "Con autorización del Ministerio Fiscal",
+    "Nunca"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 18.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "18",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18"
+   }
+  },
+  {
+   "id": "ce-lote1-030",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El secreto de las comunicaciones se garantiza salvo…",
+   "opciones": [
+    "orden del Ministerio del Interior",
+    "autorización del Ministerio Fiscal",
+    "resolución judicial",
+    "declaración del estado de alarma"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 18.3: en especial de las postales, telegráficas y telefónicas, salvo resolución judicial.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "18",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18"
+   }
+  },
+  {
+   "id": "ce-lote1-031",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué artículo establece que la ley limitará el uso de la informática para garantizar el honor y la intimidad?",
+   "opciones": [
+    "Artículo 18.4",
+    "Artículo 20.4",
+    "Artículo 105",
+    "Artículo 16.2"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 18.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "18",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a18"
+   }
+  },
+  {
+   "id": "ce-lote1-032",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El ejercicio de los derechos del artículo 20 NO puede restringirse mediante…",
+   "opciones": [
+    "resolución judicial",
+    "ley orgánica",
+    "ningún tipo de censura previa",
+    "el estado de excepción"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 20.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "20",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20"
+   }
+  },
+  {
+   "id": "ce-lote1-033",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El secuestro de publicaciones solo podrá acordarse…",
+   "opciones": [
+    "por el Gobierno",
+    "por el Ministerio Fiscal",
+    "por la autoridad gubernativa en caso de urgencia",
+    "en virtud de resolución judicial"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 20.5.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "20",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a20"
+   }
+  },
+  {
+   "id": "ce-lote1-034",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El ejercicio del derecho de reunión pacífica y sin armas…",
+   "opciones": [
+    "requiere autorización previa",
+    "requiere autorización solo en lugares cerrados",
+    "requiere inscripción en un registro",
+    "no necesitará autorización previa"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 21.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "21",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a21"
+   }
+  },
+  {
+   "id": "ce-lote1-035",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "En las reuniones en lugares de tránsito público y manifestaciones…",
+   "opciones": [
+    "se da comunicación previa a la autoridad",
+    "se pide autorización al Ayuntamiento",
+    "no hace falta ningún trámite",
+    "se requiere autorización judicial"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 21.2: comunicación previa; solo pueden prohibirse por razones fundadas de alteración del orden público, con peligro para personas o bienes.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "21",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a21"
+   }
+  },
+  {
+   "id": "ce-lote1-036",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué asociaciones prohíbe expresamente el artículo 22?",
+   "opciones": [
+    "Las secretas y las de carácter paramilitar",
+    "Las que no se inscriban en el registro",
+    "Las de carácter religioso",
+    "Las que tengan ánimo de lucro"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 22.5.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "22",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22"
+   }
+  },
+  {
+   "id": "ce-lote1-037",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Las asociaciones deberán inscribirse en un registro…",
+   "opciones": [
+    "para obtener personalidad jurídica",
+    "a los solos efectos de publicidad",
+    "para poder actuar",
+    "para recibir subvenciones"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 22.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "22",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22"
+   }
+  },
+  {
+   "id": "ce-lote1-038",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Las asociaciones solo podrán ser disueltas o suspendidas…",
+   "opciones": [
+    "en virtud de resolución judicial motivada",
+    "por el Ministerio del Interior",
+    "por acuerdo del Consejo de Ministros",
+    "por el registro de asociaciones"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 22.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "22",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a22"
+   }
+  },
+  {
+   "id": "ce-lote1-039",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El acceso en condiciones de igualdad a las funciones y cargos públicos se reconoce en el artículo…",
+   "opciones": [
+    "14",
+    "23.2",
+    "103.3",
+    "35"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 23.2, con los requisitos que señalen las leyes.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "23",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a23"
+   }
+  },
+  {
+   "id": "ce-lote1-040",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Cuál de estos derechos NO aparece en el artículo 24.2?",
+   "opciones": [
+    "A la asistencia sanitaria gratuita",
+    "A no declarar contra sí mismos",
+    "A la presunción de inocencia",
+    "A un proceso público sin dilaciones indebidas"
+   ],
+   "correcta": 0,
+   "explicacion": "El artículo 24.2 recoge las garantías procesales; la salud está en el artículo 43.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a24"
+   }
+  },
+  {
+   "id": "ce-lote1-041",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Puede la Administración civil imponer sanciones que impliquen privación de libertad?",
+   "opciones": [
+    "Sí, hasta 72 horas",
+    "Solo en estado de excepción",
+    "No, ni directa ni subsidiariamente",
+    "Sí, con autorización judicial"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 25.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "25",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25"
+   }
+  },
+  {
+   "id": "ce-lote1-042",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "Las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia…",
+   "opciones": [
+    "el castigo proporcional",
+    "la protección de la víctima",
+    "la reeducación y reinserción social",
+    "la prevención general"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 25.2; no podrán consistir en trabajos forzados.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "25",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a25"
+   }
+  },
+  {
+   "id": "ce-lote1-043",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué prohíbe el artículo 26?",
+   "opciones": [
+    "Los tribunales de excepción",
+    "Los Tribunales de Honor en la Administración civil y las organizaciones profesionales",
+    "Los tribunales militares",
+    "Los jurados populares"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 26.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "26",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a26"
+   }
+  },
+  {
+   "id": "ce-lote1-044",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "La enseñanza básica es…",
+   "opciones": [
+    "obligatoria",
+    "obligatoria y gratuita",
+    "gratuita",
+    "obligatoria hasta los 18 años"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 27.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "27",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27"
+   }
+  },
+  {
+   "id": "ce-lote1-045",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué reconoce el artículo 27.10?",
+   "opciones": [
+    "La libertad de cátedra",
+    "La autonomía de las Universidades",
+    "La libertad de creación de centros",
+    "El derecho a la educación"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 27.10: se reconoce la autonomía de las Universidades, en los términos que la ley establezca.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "27",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a27"
+   }
+  },
+  {
+   "id": "ce-lote1-046",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿A quiénes puede la ley limitar o exceptuar el derecho de sindicación?",
+   "opciones": [
+    "A todos los funcionarios",
+    "A los empleados de empresas públicas",
+    "A los trabajadores temporales",
+    "A las Fuerzas o Institutos armados y demás cuerpos sometidos a disciplina militar"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 28.1; también regula sus peculiaridades para los funcionarios públicos.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "28",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a28"
+   }
+  },
+  {
+   "id": "ce-lote1-047",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Cómo pueden ejercer el derecho de petición los miembros de las Fuerzas o Institutos armados?",
+   "opciones": [
+    "No pueden ejercerlo",
+    "Solo individualmente",
+    "Solo colectivamente",
+    "A través de sus mandos"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 29.2: solo individualmente y con arreglo a su legislación específica.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "29",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a29"
+   }
+  },
+  {
+   "id": "ce-lote1-048",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El recurso de amparo ante el Tribunal Constitucional protege…",
+   "opciones": [
+    "el artículo 14, la Sección 1.ª del Capítulo II y la objeción de conciencia",
+    "todos los derechos del Título I",
+    "solo los derechos de la Sección 1.ª",
+    "todos los derechos del Capítulo II"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 53.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "53",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53"
+   }
+  },
+  {
+   "id": "ce-lote1-049",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "La objeción de conciencia se regula en el artículo…",
+   "opciones": [
+    "16",
+    "30.2",
+    "53.3",
+    "20"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 30.2. Es recurrible en amparo por el artículo 53.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "30",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a30"
+   }
+  },
+  {
+   "id": "ce-lote1-050",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El sistema tributario, según el artículo 31.1, en ningún caso tendrá…",
+   "opciones": [
+    "carácter progresivo",
+    "alcance confiscatorio",
+    "carácter indirecto",
+    "alcance retroactivo"
+   ],
+   "correcta": 1,
+   "explicacion": "Justo, inspirado en la igualdad y la progresividad, sin alcance confiscatorio.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "31",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a31"
+   }
+  },
+  {
+   "id": "ce-lote1-051",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "El artículo 32 reconoce el derecho a contraer matrimonio…",
+   "opciones": [
+    "a todos los mayores de 16 años",
+    "solo en forma civil",
+    "al hombre y la mujer con plena igualdad jurídica",
+    "a los españoles"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 32.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "32",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a32"
+   }
+  },
+  {
+   "id": "ce-lote1-052",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué delimita el contenido del derecho a la propiedad privada?",
+   "opciones": [
+    "La función social",
+    "El interés general",
+    "El Código Civil",
+    "La utilidad pública"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 33.2: la función social de estos derechos delimitará su contenido.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "33",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a33"
+   }
+  },
+  {
+   "id": "ce-lote1-053",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué derecho reconoce el artículo 34?",
+   "opciones": [
+    "Fundación para fines de interés general",
+    "Asociación",
+    "Propiedad",
+    "Libre empresa"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 34.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "34",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a34"
+   }
+  },
+  {
+   "id": "ce-lote1-054",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "La libertad de empresa se reconoce en el marco de…",
+   "opciones": [
+    "la planificación económica",
+    "la economía social",
+    "la Unión Europea",
+    "la economía de mercado"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 38.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "38",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a38"
+   }
+  },
+  {
+   "id": "ce-lote1-055",
+   "ley": "ce",
+   "tema": "derechos",
+   "enunciado": "¿Qué garantiza la ley respecto a los convenios colectivos?",
+   "opciones": [
+    "Su fuerza vinculante",
+    "Su registro público",
+    "Su duración mínima",
+    "Su aprobación por el Gobierno"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 37.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "37",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a37"
+   }
+  },
+  {
+   "id": "ce-lote1-056",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "¿Cuándo se reformó el artículo 49, que ahora habla de «personas con discapacidad»?",
+   "opciones": [
+    "En 2011",
+    "En 2018",
+    "En 2024",
+    "En 2026"
+   ],
+   "correcta": 2,
+   "explicacion": "Reforma de 15 de febrero de 2024 (BOE-A-2024-3099).",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "49",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49"
+   }
+  },
+  {
+   "id": "ce-lote1-057",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "Según el artículo 49 vigente, se atenderán particularmente las necesidades específicas de…",
+   "opciones": [
+    "las personas mayores con discapacidad",
+    "las familias numerosas",
+    "los trabajadores con discapacidad",
+    "las mujeres y los menores con discapacidad"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 49.2, redacción de 2024.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "49",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a49"
+   }
+  },
+  {
+   "id": "ce-lote1-058",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "El artículo 50 garantiza la suficiencia económica a los ciudadanos durante la tercera edad mediante…",
+   "opciones": [
+    "pensiones adecuadas y periódicamente actualizadas",
+    "un salario mínimo vital",
+    "la asistencia social",
+    "planes de pensiones privados"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 50.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "50",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a50"
+   }
+  },
+  {
+   "id": "ce-lote1-059",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "¿Qué derecho reconoce el artículo 43?",
+   "opciones": [
+    "A la vivienda",
+    "A la protección de la salud",
+    "Al medio ambiente",
+    "A la cultura"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 43.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "43",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a43"
+   }
+  },
+  {
+   "id": "ce-lote1-060",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "Según el artículo 47, todos los españoles tienen derecho a disfrutar de…",
+   "opciones": [
+    "una vivienda en propiedad",
+    "una vivienda pública",
+    "una vivienda accesible",
+    "una vivienda digna y adecuada"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 47.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "47",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a47"
+   }
+  },
+  {
+   "id": "ce-lote1-061",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "El derecho a disfrutar de un medio ambiente adecuado se reconoce en el artículo…",
+   "opciones": [
+    "43",
+    "46",
+    "51",
+    "45"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 45.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "45",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a45"
+   }
+  },
+  {
+   "id": "ce-lote1-062",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "La defensa de los consumidores y usuarios se encuentra en el artículo…",
+   "opciones": [
+    "38",
+    "52",
+    "128",
+    "51"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 51.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "51",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a51"
+   }
+  },
+  {
+   "id": "ce-lote1-063",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "Los principios rectores del Capítulo III…",
+   "opciones": [
+    "pueden recurrirse en amparo",
+    "no vinculan a los poderes públicos",
+    "son directamente aplicables",
+    "solo pueden alegarse ante la jurisdicción ordinaria según dispongan las leyes que los desarrollen"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 53.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "53",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a53"
+   }
+  },
+  {
+   "id": "ce-lote1-064",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "El Defensor del Pueblo es…",
+   "opciones": [
+    "un órgano del Gobierno",
+    "alto comisionado de las Cortes Generales, designado por estas",
+    "un órgano del Poder Judicial",
+    "alto comisionado del Congreso de los Diputados"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 54; se regula por ley orgánica.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "54",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a54"
+   }
+  },
+  {
+   "id": "ce-lote1-065",
+   "ley": "ce",
+   "tema": "principios",
+   "enunciado": "¿Cuál de estos derechos NO puede suspenderse en el estado de excepción según el artículo 55.1?",
+   "opciones": [
+    "La libertad de residencia",
+    "El derecho de reunión",
+    "El derecho a la vida",
+    "La inviolabilidad del domicilio"
+   ],
+   "correcta": 2,
+   "explicacion": "El artículo 55.1 permite suspender los artículos 17, 18.2 y 3, 19, 20.1 a) y d) y 5, 21, 28.2 y 37.2. El 15 no está.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "55",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55"
+   }
+  },
+  {
+   "id": "ce-lote1-066",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "Según el artículo 56.1, el Rey es…",
+   "opciones": [
+    "el Jefe del Estado, símbolo de su unidad y permanencia",
+    "el Jefe del Estado y del Gobierno",
+    "el representante de la soberanía nacional",
+    "el Jefe del Ejecutivo"
+   ],
+   "correcta": 0,
+   "explicacion": "Además, arbitra y modera el funcionamiento regular de las instituciones.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "56",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56"
+   }
+  },
+  {
+   "id": "ce-lote1-067",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "La persona del Rey…",
+   "opciones": [
+    "responde ante el Tribunal Supremo",
+    "responde ante las Cortes Generales",
+    "es inviolable y no está sujeta a responsabilidad",
+    "solo es inviolable en el ejercicio de sus funciones"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 56.3; sus actos estarán siempre refrendados.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "56",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a56"
+   }
+  },
+  {
+   "id": "ce-lote1-068",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "En la sucesión a la Corona, dentro de la misma línea y grado, ¿quién es preferido según el texto del artículo 57.1?",
+   "opciones": [
+    "La persona de más edad",
+    "El varón a la mujer",
+    "La mujer al varón",
+    "Quien designe el Rey"
+   ],
+   "correcta": 1,
+   "explicacion": "Orden: línea anterior, grado más próximo, en el mismo grado el varón a la mujer, y en el mismo sexo la persona de más edad.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "57",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57"
+   }
+  },
+  {
+   "id": "ce-lote1-069",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "¿Qué dignidad tiene el Príncipe heredero?",
+   "opciones": [
+    "Príncipe de Gerona",
+    "Infante de España",
+    "Duque de Madrid",
+    "Príncipe de Asturias"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 57.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "57",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57"
+   }
+  },
+  {
+   "id": "ce-lote1-070",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "Las abdicaciones y renuncias se resuelven por…",
+   "opciones": [
+    "real decreto",
+    "ley orgánica",
+    "ley ordinaria",
+    "acuerdo del Consejo de Ministros"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 57.5.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "57",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a57"
+   }
+  },
+  {
+   "id": "ce-lote1-071",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "Si el Rey se inhabilitara para ejercer su autoridad, ¿quién debe reconocer esa imposibilidad?",
+   "opciones": [
+    "El Tribunal Constitucional",
+    "El Consejo de Ministros",
+    "El Tribunal Supremo",
+    "Las Cortes Generales"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 59.2; entonces ejerce la Regencia el Príncipe heredero si es mayor de edad.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "59",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59"
+   }
+  },
+  {
+   "id": "ce-lote1-072",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "Para ser Regente hay que ser…",
+   "opciones": [
+    "de la Familia Real",
+    "mayor de 30 años",
+    "miembro de las Cortes",
+    "español y mayor de edad"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 59.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "59",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a59"
+   }
+  },
+  {
+   "id": "ce-lote1-073",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "El Rey, al ser proclamado, presta juramento ante…",
+   "opciones": [
+    "el Tribunal Constitucional",
+    "las Cortes Generales",
+    "el Congreso de los Diputados",
+    "el Presidente del Gobierno"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 61.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "61",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a61"
+   }
+  },
+  {
+   "id": "ce-lote1-074",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "¿Cuál de estas funciones NO corresponde al Rey según el artículo 62?",
+   "opciones": [
+    "Sancionar y promulgar las leyes",
+    "Autorizar indultos generales",
+    "Ejercer el derecho de gracia",
+    "Ejercer el mando supremo de las Fuerzas Armadas"
+   ],
+   "correcta": 1,
+   "explicacion": "El Rey ejerce el derecho de gracia, pero no puede autorizar indultos generales.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "62",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a62"
+   }
+  },
+  {
+   "id": "ce-lote1-075",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "Para declarar la guerra y hacer la paz el Rey necesita…",
+   "opciones": [
+    "la autorización del Consejo de Ministros",
+    "el refrendo del Ministro de Defensa",
+    "la previa autorización de las Cortes Generales",
+    "la aprobación del Congreso por mayoría absoluta"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 63.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "63",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a63"
+   }
+  },
+  {
+   "id": "ce-lote1-076",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "¿Quién refrenda la propuesta y el nombramiento del Presidente del Gobierno?",
+   "opciones": [
+    "El Presidente del Gobierno saliente",
+    "El Presidente del Senado",
+    "El Ministro de Justicia",
+    "El Presidente del Congreso"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 64.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "64",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a64"
+   }
+  },
+  {
+   "id": "ce-lote1-077",
+   "ley": "ce",
+   "tema": "corona",
+   "enunciado": "El Rey nombra y releva a los miembros civiles y militares de su Casa…",
+   "opciones": [
+    "libremente",
+    "a propuesta del Gobierno",
+    "con refrendo del Presidente del Gobierno",
+    "con autorización de las Cortes"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 65.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "65",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a65"
+   }
+  },
+  {
+   "id": "ce-lote1-078",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Las Cortes Generales están formadas por…",
+   "opciones": [
+    "el Congreso de los Diputados",
+    "el Congreso, el Senado y el Gobierno",
+    "el Congreso y las Asambleas autonómicas",
+    "el Congreso de los Diputados y el Senado"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 66.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "66",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a66"
+   }
+  },
+  {
+   "id": "ce-lote1-079",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Los miembros de las Cortes Generales…",
+   "opciones": [
+    "no estarán ligados por mandato imperativo",
+    "están sujetos al mandato de su partido",
+    "deben votar lo que indique su grupo",
+    "pueden delegar su voto"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 67.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "67",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a67"
+   }
+  },
+  {
+   "id": "ce-lote1-080",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuántos Diputados puede tener el Congreso según la Constitución?",
+   "opciones": [
+    "Exactamente 350",
+    "Entre 300 y 400",
+    "Entre 250 y 400",
+    "Entre 300 y 350"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 68.1: un mínimo de 300 y un máximo de 400.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "68",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68"
+   }
+  },
+  {
+   "id": "ce-lote1-081",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuántos Diputados elige cada una de Ceuta y Melilla?",
+   "opciones": [
+    "Dos",
+    "Uno",
+    "Tres",
+    "Cuatro"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 68.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "68",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68"
+   }
+  },
+  {
+   "id": "ce-lote1-082",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Las elecciones al Congreso tendrán lugar…",
+   "opciones": [
+    "entre 30 y 60 días desde la terminación del mandato",
+    "dentro de los 30 días siguientes",
+    "entre 15 y 45 días desde la disolución",
+    "en el plazo de dos meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 68.6.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "68",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68"
+   }
+  },
+  {
+   "id": "ce-lote1-083",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "El Congreso electo deberá ser convocado dentro de los…",
+   "opciones": [
+    "25 días siguientes a las elecciones",
+    "15 días siguientes a las elecciones",
+    "30 días siguientes a las elecciones",
+    "2 meses siguientes"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 68.6.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "68",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a68"
+   }
+  },
+  {
+   "id": "ce-lote1-084",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "El Senado es la Cámara de…",
+   "opciones": [
+    "representación popular",
+    "segunda lectura",
+    "representación territorial",
+    "las Comunidades Autónomas"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 69.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+   }
+  },
+  {
+   "id": "ce-lote1-085",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuántos senadores se eligen en cada provincia peninsular?",
+   "opciones": [
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Cinco"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 69.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+   }
+  },
+  {
+   "id": "ce-lote1-086",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Tras la reforma de 19 de mayo de 2026, ¿cuántos senadores elige la isla de Formentera?",
+   "opciones": [
+    "Ninguno: comparte uno con Ibiza",
+    "Dos",
+    "Tres",
+    "Uno propio"
+   ],
+   "correcta": 3,
+   "explicacion": "La reforma del artículo 69.3 separa Ibiza y Formentera: cada una elige un senador.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+   }
+  },
+  {
+   "id": "ce-lote1-087",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuántos senadores eligen cada una de las islas de Gran Canaria, Mallorca y Tenerife?",
+   "opciones": [
+    "Uno",
+    "Tres",
+    "Dos",
+    "Cuatro"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 69.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+   }
+  },
+  {
+   "id": "ce-lote1-088",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuántos senadores eligen Ceuta y Melilla?",
+   "opciones": [
+    "Dos cada una",
+    "Uno cada una",
+    "Uno entre las dos",
+    "Cuatro cada una"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 69.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+   }
+  },
+  {
+   "id": "ce-lote1-089",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Las Comunidades Autónomas designan un senador y otro más por cada…",
+   "opciones": [
+    "500.000 habitantes",
+    "millón de habitantes",
+    "provincia",
+    "dos millones de habitantes"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 69.5.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+   }
+  },
+  {
+   "id": "ce-lote1-090",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuál es la última reforma del artículo 69 de la Constitución?",
+   "opciones": [
+    "La de 1992",
+    "La de 19 de mayo de 2026",
+    "La de 2011",
+    "La de 2024"
+   ],
+   "correcta": 1,
+   "explicacion": "Reforma de 19 de mayo de 2026 (BOE-A-2026-10881), que modifica el apartado 3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+   }
+  },
+  {
+   "id": "ce-lote1-091",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuál de estos cargos NO es causa de inelegibilidad según el artículo 70.1?",
+   "opciones": [
+    "Alcalde",
+    "Magistrado del Tribunal Constitucional",
+    "Defensor del Pueblo",
+    "Miembro de las Juntas Electorales"
+   ],
+   "correcta": 0,
+   "explicacion": "El artículo 70.1 incluye TC, altos cargos, Defensor del Pueblo, jueces y fiscales en activo, militares y policías en activo y miembros de las Juntas Electorales.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "70",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a70"
+   }
+  },
+  {
+   "id": "ce-lote1-092",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Las causas contra Diputados y Senadores son competencia de…",
+   "opciones": [
+    "la Sala de lo Penal del Tribunal Supremo",
+    "la Audiencia Nacional",
+    "el Tribunal Superior de Justicia",
+    "el Tribunal Constitucional"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 71.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "71",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71"
+   }
+  },
+  {
+   "id": "ce-lote1-093",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Durante su mandato, los Diputados y Senadores solo podrán ser detenidos…",
+   "opciones": [
+    "con autorización de la Cámara",
+    "en caso de flagrante delito",
+    "por orden del Tribunal Supremo",
+    "nunca"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 71.2: inmunidad; para inculparlos o procesarlos hace falta la previa autorización de la Cámara.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "71",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a71"
+   }
+  },
+  {
+   "id": "ce-lote1-094",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Los Reglamentos de las Cámaras y su reforma requieren…",
+   "opciones": [
+    "mayoría absoluta en una votación final sobre su totalidad",
+    "mayoría simple",
+    "tres quintos",
+    "dos tercios"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 72.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "72",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a72"
+   }
+  },
+  {
+   "id": "ce-lote1-095",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Los períodos ordinarios de sesiones de las Cámaras son…",
+   "opciones": [
+    "de enero a junio y de septiembre a diciembre",
+    "de octubre a diciembre y de febrero a julio",
+    "de septiembre a diciembre y de febrero a junio",
+    "de septiembre a julio"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 73.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "73",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73"
+   }
+  },
+  {
+   "id": "ce-lote1-096",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Quién NO puede pedir sesiones extraordinarias de las Cámaras?",
+   "opciones": [
+    "El Rey",
+    "El Gobierno",
+    "La Diputación Permanente",
+    "La mayoría absoluta de los miembros de una Cámara"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 73.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "73",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a73"
+   }
+  },
+  {
+   "id": "ce-lote1-097",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Qué materia puede aprobarse por delegación en Comisión Legislativa Permanente?",
+   "opciones": [
+    "Una reforma constitucional",
+    "Una ley ordinaria sobre tráfico",
+    "Los Presupuestos Generales del Estado",
+    "Una ley orgánica"
+   ],
+   "correcta": 1,
+   "explicacion": "El artículo 75.3 excluye la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "75",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a75"
+   }
+  },
+  {
+   "id": "ce-lote1-098",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Las conclusiones de las Comisiones de investigación…",
+   "opciones": [
+    "no son vinculantes para los Tribunales",
+    "vinculan a los Tribunales",
+    "las ejecuta el Ministerio Fiscal",
+    "tienen fuerza de ley"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 76.1; el resultado puede comunicarse al Ministerio Fiscal.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "76",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a76"
+   }
+  },
+  {
+   "id": "ce-lote1-099",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuántos miembros como mínimo tiene la Diputación Permanente?",
+   "opciones": [
+    "15",
+    "30",
+    "21",
+    "50"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 78.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "78",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78"
+   }
+  },
+  {
+   "id": "ce-lote1-100",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Quién preside la Diputación Permanente de cada Cámara?",
+   "opciones": [
+    "El Vicepresidente primero",
+    "El miembro de más edad",
+    "Un miembro elegido por ella",
+    "El Presidente de la Cámara respectiva"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 78.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "78",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a78"
+   }
+  },
+  {
+   "id": "ce-lote1-101",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "El voto de Senadores y Diputados es…",
+   "opciones": [
+    "personal y delegable",
+    "secreto siempre",
+    "delegable en el portavoz",
+    "personal e indelegable"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 79.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "79",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a79"
+   }
+  },
+  {
+   "id": "ce-lote1-102",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Qué mayoría exige la aprobación de una ley orgánica?",
+   "opciones": [
+    "Simple en ambas Cámaras",
+    "Tres quintos del Congreso",
+    "Absoluta de ambas Cámaras",
+    "Absoluta del Congreso en una votación final sobre el conjunto del proyecto"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 81.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "81",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81"
+   }
+  },
+  {
+   "id": "ce-lote1-103",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuál de estas materias NO está reservada a ley orgánica por el artículo 81.1?",
+   "opciones": [
+    "Desarrollo de derechos fundamentales",
+    "Estatutos de Autonomía",
+    "Presupuestos Generales del Estado",
+    "Régimen electoral general"
+   ],
+   "correcta": 2,
+   "explicacion": "Los Presupuestos se aprueban por ley ordinaria (art. 134).",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "81",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a81"
+   }
+  },
+  {
+   "id": "ce-lote1-104",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Para formar textos articulados, la delegación legislativa se otorga mediante…",
+   "opciones": [
+    "ley ordinaria",
+    "ley orgánica",
+    "ley de bases",
+    "decreto-ley"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 82.2: ley de bases para textos articulados; ley ordinaria para refundir textos legales.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "82",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82"
+   }
+  },
+  {
+   "id": "ce-lote1-105",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "La delegación legislativa NO podrá…",
+   "opciones": [
+    "fijar un plazo",
+    "entenderse concedida de modo implícito o por tiempo indeterminado",
+    "referirse a materia concreta",
+    "otorgarse al Gobierno"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 82.3; tampoco cabe subdelegar en autoridades distintas del Gobierno.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "82",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a82"
+   }
+  },
+  {
+   "id": "ce-lote1-106",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Las disposiciones del Gobierno que contienen legislación delegada se llaman…",
+   "opciones": [
+    "Decretos-leyes",
+    "Reales Decretos",
+    "Órdenes ministeriales",
+    "Decretos Legislativos"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 85.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "85",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a85"
+   }
+  },
+  {
+   "id": "ce-lote1-107",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Un Decreto-ley debe ser convalidado o derogado por el Congreso en el plazo de…",
+   "opciones": [
+    "15 días",
+    "45 días",
+    "2 meses",
+    "30 días"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 86.2: en los treinta días siguientes a su promulgación.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "86",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86"
+   }
+  },
+  {
+   "id": "ce-lote1-108",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Qué presupuesto habilita al Gobierno a dictar un Decreto-ley?",
+   "opciones": [
+    "La extraordinaria y urgente necesidad",
+    "Una delegación de las Cortes",
+    "El estado de alarma",
+    "La disolución de las Cortes"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 86.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "86",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86"
+   }
+  },
+  {
+   "id": "ce-lote1-109",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuál de estas materias NO puede regularse por Decreto-ley?",
+   "opciones": [
+    "El régimen electoral general",
+    "Ayudas por una catástrofe",
+    "Medidas tributarias urgentes",
+    "Medidas de vivienda"
+   ],
+   "correcta": 0,
+   "explicacion": "El artículo 86.1 excluye las instituciones básicas del Estado, los derechos del Título I, el régimen de las Comunidades Autónomas y el derecho electoral general.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "86",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a86"
+   }
+  },
+  {
+   "id": "ce-lote1-110",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cuántas firmas acreditadas exige la iniciativa legislativa popular?",
+   "opciones": [
+    "100.000",
+    "500.000",
+    "250.000",
+    "1.000.000"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 87.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "87",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87"
+   }
+  },
+  {
+   "id": "ce-lote1-111",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿En qué materia SÍ cabe la iniciativa legislativa popular?",
+   "opciones": [
+    "Tributaria",
+    "Protección de animales",
+    "Prerrogativa de gracia",
+    "Materia propia de ley orgánica"
+   ],
+   "correcta": 1,
+   "explicacion": "El artículo 87.3 excluye materias de ley orgánica, tributarias, de carácter internacional y la prerrogativa de gracia.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "87",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a87"
+   }
+  },
+  {
+   "id": "ce-lote1-112",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Los proyectos de ley se aprueban en…",
+   "opciones": [
+    "el Congreso",
+    "la Comisión General de Secretarios de Estado",
+    "el Senado",
+    "el Consejo de Ministros"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 88; se remiten al Congreso con exposición de motivos y antecedentes.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "88",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a88"
+   }
+  },
+  {
+   "id": "ce-lote1-113",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿De qué plazo dispone el Senado para vetar o enmendar un proyecto ordinario?",
+   "opciones": [
+    "20 días",
+    "2 meses",
+    "1 mes",
+    "3 meses"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 90.2; 20 días naturales en los proyectos urgentes.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "90",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90"
+   }
+  },
+  {
+   "id": "ce-lote1-114",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Qué mayoría necesita el Senado para oponer un veto?",
+   "opciones": [
+    "Simple",
+    "Tres quintos",
+    "Dos tercios",
+    "Absoluta"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 90.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "90",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90"
+   }
+  },
+  {
+   "id": "ce-lote1-115",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Cómo puede el Congreso levantar el veto del Senado de inmediato?",
+   "opciones": [
+    "Por mayoría simple",
+    "Ratificando el texto inicial por mayoría absoluta",
+    "Por tres quintos",
+    "No puede, debe esperar dos meses"
+   ],
+   "correcta": 1,
+   "explicacion": "Por mayoría absoluta de inmediato, o por mayoría simple pasados dos meses desde el veto.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "90",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a90"
+   }
+  },
+  {
+   "id": "ce-lote1-116",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "El Rey sancionará las leyes aprobadas por las Cortes en el plazo de…",
+   "opciones": [
+    "8 días",
+    "15 días",
+    "30 días",
+    "2 meses"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 91.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "91",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a91"
+   }
+  },
+  {
+   "id": "ce-lote1-117",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "¿Quién autoriza previamente el referéndum consultivo?",
+   "opciones": [
+    "El Congreso de los Diputados",
+    "El Senado",
+    "Las Cortes Generales en sesión conjunta",
+    "El Consejo de Estado"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 92.2: lo convoca el Rey a propuesta del Presidente del Gobierno, previamente autorizada por el Congreso.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "92",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a92"
+   }
+  },
+  {
+   "id": "ce-lote1-118",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Los tratados que atribuyen competencias constitucionales a una organización internacional se autorizan mediante…",
+   "opciones": [
+    "ley ordinaria",
+    "acuerdo del Consejo de Ministros",
+    "referéndum",
+    "ley orgánica"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 93.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "93",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a93"
+   }
+  },
+  {
+   "id": "ce-lote1-119",
+   "ley": "ce",
+   "tema": "cortes",
+   "enunciado": "Un tratado que contenga estipulaciones contrarias a la Constitución exige…",
+   "opciones": [
+    "la previa revisión constitucional",
+    "la autorización del Congreso",
+    "un referéndum consultivo",
+    "el dictamen del Consejo de Estado"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 95.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "95",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a95"
+   }
+  },
+  {
+   "id": "ce-lote1-120",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "¿A quién corresponde la potestad reglamentaria según el artículo 97?",
+   "opciones": [
+    "Al Gobierno",
+    "A las Cortes",
+    "Al Rey",
+    "Al Consejo de Estado"
+   ],
+   "correcta": 0,
+   "explicacion": "El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado, y ejerce la función ejecutiva y la potestad reglamentaria.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "97",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97"
+   }
+  },
+  {
+   "id": "ce-lote1-121",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "En la investidura, si el candidato no obtiene la mayoría absoluta, se hace una nueva votación…",
+   "opciones": [
+    "48 horas después, por mayoría simple",
+    "24 horas después, por mayoría simple",
+    "una semana después, por mayoría absoluta",
+    "48 horas después, por tres quintos"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 99.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "99",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99"
+   }
+  },
+  {
+   "id": "ce-lote1-122",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "Si en dos meses desde la primera votación de investidura ningún candidato obtiene la confianza…",
+   "opciones": [
+    "gobierna el Presidente en funciones",
+    "decide el Senado",
+    "el Rey disuelve ambas Cámaras y convoca elecciones",
+    "se convoca un referéndum"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 99.5, con el refrendo del Presidente del Congreso.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "99",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a99"
+   }
+  },
+  {
+   "id": "ce-lote1-123",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "Los Ministros son nombrados y separados por…",
+   "opciones": [
+    "el Presidente del Gobierno",
+    "el Congreso",
+    "el Rey, a propuesta del Presidente del Gobierno",
+    "el Rey, libremente"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 100.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "100",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a100"
+   }
+  },
+  {
+   "id": "ce-lote1-124",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "¿Cuál de estas NO es causa de cese del Gobierno según el artículo 101?",
+   "opciones": [
+    "La celebración de elecciones generales",
+    "La pérdida de la confianza parlamentaria",
+    "La dimisión de un Vicepresidente",
+    "El fallecimiento del Presidente"
+   ],
+   "correcta": 2,
+   "explicacion": "Cesa tras elecciones generales, pérdida de confianza, dimisión o fallecimiento de su Presidente.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "101",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a101"
+   }
+  },
+  {
+   "id": "ce-lote1-125",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "La responsabilidad criminal del Presidente y los miembros del Gobierno se exige ante…",
+   "opciones": [
+    "la Audiencia Nacional",
+    "el Tribunal Constitucional",
+    "la Sala de lo Penal del Tribunal Supremo",
+    "el Congreso"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 102.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "102",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a102"
+   }
+  },
+  {
+   "id": "ce-lote1-126",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "Para acusar al Gobierno por traición, la iniciativa debe partir de…",
+   "opciones": [
+    "la cuarta parte del Congreso, con aprobación por mayoría absoluta",
+    "la décima parte del Congreso",
+    "50 Diputados",
+    "el Fiscal General del Estado"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 102.2; no se aplica la prerrogativa de gracia.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "102",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a102"
+   }
+  },
+  {
+   "id": "ce-lote1-127",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "¿Cuál de estos NO es un principio de actuación de la Administración del artículo 103.1?",
+   "opciones": [
+    "Eficacia",
+    "Jerarquía",
+    "Desconcentración",
+    "Publicidad de las normas"
+   ],
+   "correcta": 3,
+   "explicacion": "Eficacia, jerarquía, descentralización, desconcentración y coordinación. La publicidad de las normas está en el 9.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "103",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103"
+   }
+  },
+  {
+   "id": "ce-lote1-128",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "El acceso a la función pública se hará de acuerdo con los principios de…",
+   "opciones": [
+    "igualdad y publicidad",
+    "mérito y capacidad",
+    "transparencia y objetividad",
+    "libre concurrencia"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 103.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "103",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a103"
+   }
+  },
+  {
+   "id": "ce-lote1-129",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "Las Fuerzas y Cuerpos de seguridad dependen…",
+   "opciones": [
+    "del Gobierno",
+    "del Ministerio de Defensa",
+    "de las Comunidades Autónomas",
+    "del Poder Judicial"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 104.1: bajo la dependencia del Gobierno, protegen los derechos y libertades y garantizan la seguridad ciudadana.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "104",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a104"
+   }
+  },
+  {
+   "id": "ce-lote1-130",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "¿Cuál de estos NO es un límite del acceso a archivos y registros administrativos según el artículo 105 b)?",
+   "opciones": [
+    "La seguridad y defensa del Estado",
+    "La eficacia administrativa",
+    "La averiguación de los delitos",
+    "La intimidad de las personas"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 105 b).",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "105",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a105"
+   }
+  },
+  {
+   "id": "ce-lote1-131",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "Los particulares tienen derecho a ser indemnizados por los daños causados por los servicios públicos, salvo en casos de…",
+   "opciones": [
+    "culpa leve",
+    "caso fortuito",
+    "estado de alarma",
+    "fuerza mayor"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 106.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "106",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a106"
+   }
+  },
+  {
+   "id": "ce-lote1-132",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "El supremo órgano consultivo del Gobierno es…",
+   "opciones": [
+    "el Consejo General del Poder Judicial",
+    "el Tribunal de Cuentas",
+    "el Consejo Económico y Social",
+    "el Consejo de Estado"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 107.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "107",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a107"
+   }
+  },
+  {
+   "id": "ce-lote1-133",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "El Gobierno responde solidariamente de su gestión política ante…",
+   "opciones": [
+    "el Rey",
+    "las Cortes Generales",
+    "el Senado",
+    "el Congreso de los Diputados"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 108.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "108",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a108"
+   }
+  },
+  {
+   "id": "ce-lote1-134",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "En la cuestión de confianza, la confianza se entiende otorgada cuando vota a favor…",
+   "opciones": [
+    "la mayoría absoluta",
+    "tres quintos",
+    "la mayoría simple",
+    "dos tercios"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 112.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "112",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a112"
+   }
+  },
+  {
+   "id": "ce-lote1-135",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "¿Quién puede proponer una moción de censura?",
+   "opciones": [
+    "Al menos la décima parte de los Diputados",
+    "50 Diputados",
+    "Un grupo parlamentario",
+    "La cuarta parte del Congreso"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 113.2; debe incluir un candidato a la Presidencia del Gobierno.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "113",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113"
+   }
+  },
+  {
+   "id": "ce-lote1-136",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "La moción de censura no podrá votarse hasta que pasen…",
+   "opciones": [
+    "2 días",
+    "5 días",
+    "7 días",
+    "15 días"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 113.3; en los dos primeros días pueden presentarse mociones alternativas.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "113",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113"
+   }
+  },
+  {
+   "id": "ce-lote1-137",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "Si la moción de censura no prospera, sus firmantes no podrán presentar otra…",
+   "opciones": [
+    "durante el mismo período de sesiones",
+    "en un año",
+    "en la misma legislatura",
+    "en seis meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 113.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "113",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113"
+   }
+  },
+  {
+   "id": "ce-lote1-138",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "¿Cuándo NO puede el Presidente proponer la disolución de las Cortes?",
+   "opciones": [
+    "Cuando esté en trámite una moción de censura",
+    "En período de sesiones",
+    "Sin acuerdo del Consejo de Estado",
+    "En el primer año de legislatura, en todo caso"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 115.2. Además, no puede haber nueva disolución antes de un año desde la anterior, salvo el caso del 99.5.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "115",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a115"
+   }
+  },
+  {
+   "id": "ce-lote1-139",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "El estado de alarma lo declara el Gobierno por un plazo máximo de…",
+   "opciones": [
+    "8 días",
+    "15 días",
+    "30 días",
+    "60 días"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 116.2; la prórroga requiere autorización del Congreso.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "116",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116"
+   }
+  },
+  {
+   "id": "ce-lote1-140",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "El estado de excepción no puede exceder de…",
+   "opciones": [
+    "15 días",
+    "30 días, prorrogable por otro plazo igual",
+    "60 días",
+    "90 días"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 116.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "116",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116"
+   }
+  },
+  {
+   "id": "ce-lote1-141",
+   "ley": "ce",
+   "tema": "gobierno",
+   "enunciado": "¿Cómo se declara el estado de sitio?",
+   "opciones": [
+    "Por el Gobierno, dando cuenta al Congreso",
+    "Por el Rey",
+    "Por mayoría absoluta de las Cortes",
+    "Por mayoría absoluta del Congreso, a propuesta exclusiva del Gobierno"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 116.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "116",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a116"
+   }
+  },
+  {
+   "id": "ce-lote1-142",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "La justicia emana del pueblo y se administra en nombre…",
+   "opciones": [
+    "del Rey",
+    "del pueblo",
+    "del Estado",
+    "de la Constitución"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 117.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "117",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a117"
+   }
+  },
+  {
+   "id": "ce-lote1-143",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "La justicia será gratuita…",
+   "opciones": [
+    "siempre",
+    "solo en el orden penal",
+    "solo para los españoles",
+    "cuando lo disponga la ley y, en todo caso, para quien acredite insuficiencia de recursos"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 119.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "119",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a119"
+   }
+  },
+  {
+   "id": "ce-lote1-144",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "El procedimiento judicial será predominantemente…",
+   "opciones": [
+    "escrito",
+    "electrónico",
+    "secreto en la instrucción",
+    "oral, sobre todo en materia criminal"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 120.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "120",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a120"
+   }
+  },
+  {
+   "id": "ce-lote1-145",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "Los daños causados por error judicial dan derecho a una indemnización a cargo de…",
+   "opciones": [
+    "el juez responsable",
+    "el Consejo General del Poder Judicial",
+    "la Comunidad Autónoma",
+    "el Estado"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 121.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "121",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a121"
+   }
+  },
+  {
+   "id": "ce-lote1-146",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "¿Cuántos miembros, además de su Presidente, componen el Consejo General del Poder Judicial?",
+   "opciones": [
+    "20",
+    "12",
+    "15",
+    "21"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 122.3: el Presidente del Tribunal Supremo y veinte miembros nombrados por el Rey por cinco años.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "122",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a122"
+   }
+  },
+  {
+   "id": "ce-lote1-147",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "¿Por cuánto tiempo se nombra a los vocales del CGPJ?",
+   "opciones": [
+    "5 años",
+    "4 años",
+    "6 años",
+    "9 años"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 122.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "122",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a122"
+   }
+  },
+  {
+   "id": "ce-lote1-148",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "El Presidente del Tribunal Supremo es nombrado por el Rey a propuesta de…",
+   "opciones": [
+    "el Gobierno",
+    "el Consejo General del Poder Judicial",
+    "el Congreso",
+    "el propio Tribunal Supremo"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 123.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "123",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a123"
+   }
+  },
+  {
+   "id": "ce-lote1-149",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "El Fiscal General del Estado es nombrado por el Rey…",
+   "opciones": [
+    "a propuesta del Gobierno, oído el CGPJ",
+    "a propuesta del CGPJ",
+    "a propuesta del Congreso",
+    "a propuesta del Ministro de Justicia"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 124.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "124",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a124"
+   }
+  },
+  {
+   "id": "ce-lote1-150",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "¿Qué instituciones de participación ciudadana en la justicia recoge el artículo 125?",
+   "opciones": [
+    "La acción popular y el Jurado",
+    "El Defensor del Pueblo",
+    "Los jueces de paz",
+    "Los tribunales consuetudinarios exclusivamente"
+   ],
+   "correcta": 0,
+   "explicacion": "También los Tribunales consuetudinarios y tradicionales.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "125",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a125"
+   }
+  },
+  {
+   "id": "ce-lote1-151",
+   "ley": "ce",
+   "tema": "judicial",
+   "enunciado": "Los jueces, magistrados y fiscales en activo NO pueden…",
+   "opciones": [
+    "votar",
+    "asociarse profesionalmente",
+    "pertenecer a partidos políticos o sindicatos",
+    "ser profesores"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 127.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "127",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a127"
+   }
+  },
+  {
+   "id": "ce-lote1-152",
+   "ley": "ce",
+   "tema": "economia",
+   "enunciado": "El Gobierno debe presentar los Presupuestos Generales al Congreso al menos…",
+   "opciones": [
+    "un mes antes",
+    "dos meses antes",
+    "tres meses antes",
+    "seis meses antes"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 134.3: al menos tres meses antes de la expiración de los del año anterior.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "134",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+   }
+  },
+  {
+   "id": "ce-lote1-153",
+   "ley": "ce",
+   "tema": "economia",
+   "enunciado": "Si la Ley de Presupuestos no se aprueba antes del primer día del ejercicio…",
+   "opciones": [
+    "el Gobierno aprueba unos por decreto-ley",
+    "se convocan elecciones",
+    "decide el Senado",
+    "se prorrogan automáticamente los del ejercicio anterior"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 134.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "134",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a134"
+   }
+  },
+  {
+   "id": "ce-lote1-154",
+   "ley": "ce",
+   "tema": "economia",
+   "enunciado": "¿En qué año se reformó el artículo 135 sobre estabilidad presupuestaria?",
+   "opciones": [
+    "1992",
+    "2008",
+    "2024",
+    "2011"
+   ],
+   "correcta": 3,
+   "explicacion": "Reforma de 27 de septiembre de 2011.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "135",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135"
+   }
+  },
+  {
+   "id": "ce-lote1-155",
+   "ley": "ce",
+   "tema": "economia",
+   "enunciado": "Según el artículo 135.3, los créditos para pagar los intereses y el capital de la deuda pública…",
+   "opciones": [
+    "se aprueban por ley orgánica",
+    "no pueden superar el 60 % del PIB",
+    "tienen prioridad absoluta",
+    "requieren autorización europea"
+   ],
+   "correcta": 2,
+   "explicacion": "Gozarán de prioridad absoluta.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "135",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a135"
+   }
+  },
+  {
+   "id": "ce-lote1-156",
+   "ley": "ce",
+   "tema": "economia",
+   "enunciado": "El Tribunal de Cuentas depende directamente…",
+   "opciones": [
+    "del Gobierno",
+    "del Ministerio de Hacienda",
+    "del Tribunal Supremo",
+    "de las Cortes Generales"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 136.1: supremo órgano fiscalizador de las cuentas del Estado y del sector público.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "136",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a136"
+   }
+  },
+  {
+   "id": "ce-lote1-157",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "El Estado se organiza territorialmente en…",
+   "opciones": [
+    "Comunidades Autónomas y provincias",
+    "regiones y nacionalidades",
+    "municipios, provincias y Comunidades Autónomas",
+    "municipios, comarcas y provincias"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 137.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "137",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a137"
+   }
+  },
+  {
+   "id": "ce-lote1-158",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "Los Alcaldes son elegidos…",
+   "opciones": [
+    "por los vecinos siempre",
+    "por la Diputación",
+    "por el Delegado del Gobierno",
+    "por los Concejales o por los vecinos"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 140.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "140",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a140"
+   }
+  },
+  {
+   "id": "ce-lote1-159",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "Cualquier alteración de los límites provinciales debe aprobarla…",
+   "opciones": [
+    "la Comunidad Autónoma",
+    "el Gobierno por real decreto",
+    "el Senado",
+    "las Cortes Generales mediante ley orgánica"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 141.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "141",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a141"
+   }
+  },
+  {
+   "id": "ce-lote1-160",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "En los archipiélagos, las islas tienen administración propia en forma de…",
+   "opciones": [
+    "Cabildos o Consejos",
+    "Diputaciones",
+    "Comarcas",
+    "Mancomunidades"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 141.4.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "141",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a141"
+   }
+  },
+  {
+   "id": "ce-lote1-161",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "¿En qué plazo debe cumplirse la iniciativa autonómica del artículo 143?",
+   "opciones": [
+    "3 meses",
+    "1 año",
+    "6 meses",
+    "5 años"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 143.2: seis meses desde el primer acuerdo de una Corporación local.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "143",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a143"
+   }
+  },
+  {
+   "id": "ce-lote1-162",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "El artículo 145.1 prohíbe…",
+   "opciones": [
+    "los convenios entre Comunidades Autónomas",
+    "las Comunidades uniprovinciales",
+    "los Estatutos especiales",
+    "la federación de Comunidades Autónomas"
+   ],
+   "correcta": 3,
+   "explicacion": "En ningún caso se admitirá la federación de Comunidades Autónomas.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "145",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a145"
+   }
+  },
+  {
+   "id": "ce-lote1-163",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "El Estatuto de Autonomía es…",
+   "opciones": [
+    "una ley ordinaria autonómica",
+    "un reglamento del Estado",
+    "un tratado entre Estado y Comunidad",
+    "la norma institucional básica de cada Comunidad Autónoma"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 147.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "147",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a147"
+   }
+  },
+  {
+   "id": "ce-lote1-164",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "¿Cuánto tiempo debía pasar para que las Comunidades del artículo 148 ampliaran sus competencias?",
+   "opciones": [
+    "5 años",
+    "2 años",
+    "10 años",
+    "No hay plazo"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 148.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "148",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a148"
+   }
+  },
+  {
+   "id": "ce-lote1-165",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "¿Cuál de estas es competencia exclusiva del Estado según el artículo 149.1?",
+   "opciones": [
+    "Las relaciones internacionales",
+    "Las ferias interiores",
+    "La artesanía",
+    "La promoción del deporte"
+   ],
+   "correcta": 0,
+   "explicacion": "Las demás figuran entre las que pueden asumir las Comunidades (art. 148).",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "149",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a149"
+   }
+  },
+  {
+   "id": "ce-lote1-166",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "Las leyes de armonización requieren…",
+   "opciones": [
+    "mayoría simple del Congreso",
+    "tres quintos del Senado",
+    "mayoría absoluta de cada Cámara",
+    "acuerdo de las Comunidades"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 150.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "150",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a150"
+   }
+  },
+  {
+   "id": "ce-lote1-167",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "¿Qué órgano culmina la organización judicial en el territorio de una Comunidad Autónoma?",
+   "opciones": [
+    "El Tribunal Superior de Justicia",
+    "La Audiencia Provincial",
+    "La Audiencia Nacional",
+    "El Tribunal Supremo"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 152.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "152",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a152"
+   }
+  },
+  {
+   "id": "ce-lote1-168",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "El control de la administración autónoma y de sus normas reglamentarias corresponde a…",
+   "opciones": [
+    "el Tribunal Constitucional",
+    "el Tribunal de Cuentas",
+    "la jurisdicción contencioso-administrativa",
+    "el Gobierno"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 153 c).",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "153",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a153"
+   }
+  },
+  {
+   "id": "ce-lote1-169",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "¿Quién dirige la Administración del Estado en el territorio de una Comunidad Autónoma?",
+   "opciones": [
+    "El Presidente de la Comunidad",
+    "El Subdelegado provincial",
+    "El Consejero de Presidencia",
+    "Un Delegado nombrado por el Gobierno"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 154.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "154",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a154"
+   }
+  },
+  {
+   "id": "ce-lote1-170",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "Para aplicar el artículo 155, el Gobierno necesita…",
+   "opciones": [
+    "autorización del Congreso por mayoría simple",
+    "aprobación por mayoría absoluta del Senado, tras requerir al Presidente autonómico",
+    "dictamen del Tribunal Constitucional",
+    "declarar el estado de excepción"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 155.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "155",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a155"
+   }
+  },
+  {
+   "id": "ce-lote1-171",
+   "ley": "ce",
+   "tema": "territorial",
+   "enunciado": "Para corregir desequilibrios económicos interterritoriales se constituye…",
+   "opciones": [
+    "el Fondo de Compensación",
+    "el Fondo de Garantía",
+    "el Fondo Social",
+    "el Fondo de Suficiencia"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 158.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "158",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a158"
+   }
+  },
+  {
+   "id": "ce-lote1-172",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "¿Cuántos miembros tiene el Tribunal Constitucional?",
+   "opciones": [
+    "12",
+    "9",
+    "15",
+    "20"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 159.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "159",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159"
+   }
+  },
+  {
+   "id": "ce-lote1-173",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "¿Cuántos magistrados del Tribunal Constitucional propone el Gobierno?",
+   "opciones": [
+    "Dos",
+    "Cuatro",
+    "Tres",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Cuatro el Congreso, cuatro el Senado (ambos por tres quintos), dos el Gobierno y dos el CGPJ.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "159",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159"
+   }
+  },
+  {
+   "id": "ce-lote1-174",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "Los magistrados del Tribunal Constitucional se nombran por…",
+   "opciones": [
+    "9 años, renovándose por terceras partes cada tres",
+    "6 años, renovándose por mitades",
+    "12 años",
+    "5 años"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 159.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "159",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159"
+   }
+  },
+  {
+   "id": "ce-lote1-175",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "¿Cuántos años de ejercicio profesional se exigen para ser magistrado del Tribunal Constitucional?",
+   "opciones": [
+    "10",
+    "15",
+    "12",
+    "20"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 159.2: juristas de reconocida competencia con más de quince años de ejercicio.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "159",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a159"
+   }
+  },
+  {
+   "id": "ce-lote1-176",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "El Presidente del Tribunal Constitucional se nombra por…",
+   "opciones": [
+    "3 años",
+    "9 años",
+    "5 años",
+    "4 años"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 160: lo nombra el Rey entre sus miembros, a propuesta del Tribunal en pleno.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "160",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a160"
+   }
+  },
+  {
+   "id": "ce-lote1-177",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "Si el Gobierno impugna una disposición autonómica, el Tribunal debe ratificar o levantar la suspensión en un plazo no superior a…",
+   "opciones": [
+    "1 mes",
+    "3 meses",
+    "6 meses",
+    "5 meses"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 161.2.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "161",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a161"
+   }
+  },
+  {
+   "id": "ce-lote1-178",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "¿Quién NO está legitimado para interponer el recurso de inconstitucionalidad?",
+   "opciones": [
+    "50 Senadores",
+    "El Ministerio Fiscal",
+    "El Defensor del Pueblo",
+    "El Presidente del Gobierno"
+   ],
+   "correcta": 1,
+   "explicacion": "El Ministerio Fiscal está legitimado para el amparo, no para el recurso de inconstitucionalidad (art. 162.1).",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "162",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a162"
+   }
+  },
+  {
+   "id": "ce-lote1-179",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "La cuestión de inconstitucionalidad la plantea…",
+   "opciones": [
+    "el Defensor del Pueblo",
+    "cualquier ciudadano",
+    "el Gobierno",
+    "un órgano judicial"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 163; sus efectos en ningún caso serán suspensivos.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "163",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a163"
+   }
+  },
+  {
+   "id": "ce-lote1-180",
+   "ley": "ce",
+   "tema": "tc",
+   "enunciado": "Las sentencias del Tribunal Constitucional tienen valor de cosa juzgada a partir de…",
+   "opciones": [
+    "el día siguiente de su publicación",
+    "su firma",
+    "su notificación",
+    "los 20 días de su publicación"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 164.1; contra ellas no cabe recurso alguno.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "164",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a164"
+   }
+  },
+  {
+   "id": "ce-lote1-181",
+   "ley": "ce",
+   "tema": "reforma",
+   "enunciado": "¿Quién NO puede iniciar una reforma constitucional?",
+   "opciones": [
+    "El Gobierno",
+    "Los ciudadanos con 500.000 firmas",
+    "El Senado",
+    "Las Asambleas de las Comunidades Autónomas"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 166: la iniciativa se ejerce según el 87.1 y 2; la iniciativa popular queda fuera.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "166",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a166"
+   }
+  },
+  {
+   "id": "ce-lote1-182",
+   "ley": "ce",
+   "tema": "reforma",
+   "enunciado": "En el procedimiento ordinario del artículo 167, la reforma se aprueba por…",
+   "opciones": [
+    "tres quintos de cada Cámara",
+    "mayoría absoluta de cada Cámara",
+    "dos tercios de cada Cámara",
+    "mayoría simple y referéndum"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 167.1.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "167",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167"
+   }
+  },
+  {
+   "id": "ce-lote1-183",
+   "ley": "ce",
+   "tema": "reforma",
+   "enunciado": "¿Quién puede pedir un referéndum sobre una reforma del artículo 167?",
+   "opciones": [
+    "El Gobierno",
+    "500.000 ciudadanos",
+    "Las Comunidades Autónomas",
+    "La décima parte de los miembros de cualquiera de las Cámaras, en 15 días"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 167.3.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "167",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a167"
+   }
+  },
+  {
+   "id": "ce-lote1-184",
+   "ley": "ce",
+   "tema": "reforma",
+   "enunciado": "¿Qué partes exigen el procedimiento agravado del artículo 168?",
+   "opciones": [
+    "Todo el Título I",
+    "El Título VIII",
+    "El Título preliminar, la Sección 1.ª del Capítulo II del Título I y el Título II",
+    "Los Títulos III y IV"
+   ],
+   "correcta": 2,
+   "explicacion": "También la revisión total de la Constitución.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "168",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168"
+   }
+  },
+  {
+   "id": "ce-lote1-185",
+   "ley": "ce",
+   "tema": "reforma",
+   "enunciado": "En el procedimiento agravado, aprobado el principio de la reforma por dos tercios…",
+   "opciones": [
+    "se convoca un referéndum",
+    "decide el Tribunal Constitucional",
+    "el Rey sanciona la reforma",
+    "se disuelven inmediatamente las Cortes"
+   ],
+   "correcta": 3,
+   "explicacion": "Las nuevas Cámaras ratifican la decisión, aprueban el texto por dos tercios y se somete a referéndum.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "168",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a168"
+   }
+  },
+  {
+   "id": "ce-lote1-186",
+   "ley": "ce",
+   "tema": "reforma",
+   "enunciado": "No se puede iniciar una reforma constitucional…",
+   "opciones": [
+    "en tiempo de guerra o durante los estados del artículo 116",
+    "en año electoral",
+    "sin dictamen del Consejo de Estado",
+    "durante el período de sesiones"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 169.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "169",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169"
+   }
+  },
+  {
+   "id": "ce-lote1-187",
+   "ley": "ce",
+   "tema": "reforma",
+   "enunciado": "¿Cuántos artículos tiene la Constitución Española?",
+   "opciones": [
+    "159",
+    "169",
+    "196",
+    "179"
+   ],
+   "correcta": 1,
+   "explicacion": "Título preliminar y diez títulos con 169 artículos, más disposiciones adicionales, transitorias, derogatoria y final.",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "169",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a169"
+   }
+  },
+  {
+   "id": "ce-lote1-188",
+   "ley": "ce",
+   "tema": "reforma",
+   "enunciado": "¿Cuántas veces se ha reformado la Constitución hasta diciembre de 2026?",
+   "opciones": [
+    "Cuatro",
+    "Dos",
+    "Tres",
+    "Cinco"
+   ],
+   "correcta": 0,
+   "explicacion": "1992 (art. 13.2), 2011 (art. 135), 2024 (art. 49) y 2026 (art. 69.3).",
+   "fuente": {
+    "norma": "Constitución Española",
+    "id": "BOE-A-1978-31229",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a69"
+   }
+  },
+  {
+   "id": "l39-lote1-001",
+   "ley": "l39",
+   "tema": "general",
+   "enunciado": "¿Tienen capacidad de obrar ante la Administración los menores de edad?",
+   "opciones": [
+    "Sí, para los derechos cuyo ejercicio y defensa les permita el ordenamiento sin asistencia de quien ejerza la patria potestad",
+    "Nunca",
+    "Solo a partir de los 16 años",
+    "Solo con autorización judicial"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 3 b), salvo el caso de menores incapacitados cuando la extensión de la incapacitación afecte a esos derechos.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a3"
+   }
+  },
+  {
+   "id": "l39-lote1-002",
+   "ley": "l39",
+   "tema": "general",
+   "enunciado": "¿Quién NO se considera interesado en el procedimiento según el artículo 4?",
+   "opciones": [
+    "Quien lo promueva como titular de derechos o intereses legítimos",
+    "Quien tenga derechos que puedan resultar afectados por la decisión",
+    "Cualquier ciudadano que lo solicite sin interés alguno",
+    "Quien tenga intereses legítimos afectados y se persone antes de la resolución definitiva"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 4.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a4"
+   }
+  },
+  {
+   "id": "l39-lote1-003",
+   "ley": "l39",
+   "tema": "general",
+   "enunciado": "¿En cuál de estos casos se presume la representación, sin necesidad de acreditarla?",
+   "opciones": [
+    "Para los actos y gestiones de mero trámite",
+    "Para interponer recursos",
+    "Para desistir de acciones",
+    "Para renunciar a derechos"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 5.3: para formular solicitudes, presentar declaraciones responsables, interponer recursos, desistir o renunciar debe acreditarse; para el mero trámite se presume.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a5"
+   }
+  },
+  {
+   "id": "l39-lote1-004",
+   "ley": "l39",
+   "tema": "general",
+   "enunciado": "¿Cuál es la validez máxima de un poder inscrito en el registro electrónico de apoderamientos?",
+   "opciones": [
+    "Un año",
+    "Tres años",
+    "Indefinida",
+    "Cinco años"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 6.6: cinco años como máximo a contar desde la fecha de inscripción.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a6"
+   }
+  },
+  {
+   "id": "l39-lote1-005",
+   "ley": "l39",
+   "tema": "general",
+   "enunciado": "Si hay varios interesados y no han señalado representante, las actuaciones se entienden con…",
+   "opciones": [
+    "todos ellos",
+    "el que figure en primer término",
+    "el de mayor edad",
+    "el que elija la Administración"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 7.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "7",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a7"
+   }
+  },
+  {
+   "id": "l39-lote1-006",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "¿Quién está obligado a relacionarse electrónicamente con la Administración?",
+   "opciones": [
+    "Todas las personas físicas",
+    "Los mayores de 65 años",
+    "Los extranjeros residentes",
+    "Las personas jurídicas"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 14.2 a). Las personas físicas pueden elegir, salvo que estén obligadas.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14"
+   }
+  },
+  {
+   "id": "l39-lote1-007",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "¿Cuál de estos NO está obligado por la ley a relacionarse electrónicamente con la Administración?",
+   "opciones": [
+    "Una entidad sin personalidad jurídica",
+    "Un profesional de colegiación obligatoria en el ejercicio de su actividad",
+    "Una persona física que no ejerce ninguna actividad profesional",
+    "Un empleado público, para los trámites por razón de su condición de empleado"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 14.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14"
+   }
+  },
+  {
+   "id": "l39-lote1-008",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "¿Dónde NO se pueden presentar documentos dirigidos a la Administración según el artículo 16.4?",
+   "opciones": [
+    "En el registro electrónico de la Administración",
+    "En cualquier notaría",
+    "En las oficinas de Correos",
+    "En las representaciones diplomáticas u oficinas consulares de España"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 16.4: registro electrónico, Correos, oficinas consulares, oficinas de asistencia en materia de registros y cualquier otro que establezcan las disposiciones vigentes.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "16",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a16"
+   }
+  },
+  {
+   "id": "l39-lote1-009",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "La comparecencia de las personas ante las oficinas públicas solo es obligatoria cuando…",
+   "opciones": [
+    "lo decida el órgano instructor",
+    "se trate de procedimientos sancionadores",
+    "el interesado no tenga certificado digital",
+    "esté prevista en una norma con rango de ley"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 19.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "19",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a19"
+   }
+  },
+  {
+   "id": "l39-lote1-010",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "Si la norma del procedimiento no fija plazo máximo para resolver, este será de…",
+   "opciones": [
+    "un mes",
+    "tres meses",
+    "seis meses",
+    "un año"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 21.3.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "21",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+   }
+  },
+  {
+   "id": "l39-lote1-011",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "El plazo máximo para resolver que fije la norma reguladora no podrá exceder de…",
+   "opciones": [
+    "tres meses",
+    "un año",
+    "dos años",
+    "seis meses, salvo que una ley o el Derecho de la UE prevea otro"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 21.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "21",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+   }
+  },
+  {
+   "id": "l39-lote1-012",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "Contra el acuerdo que amplía el plazo máximo para resolver…",
+   "opciones": [
+    "cabe recurso de alzada",
+    "cabe recurso de reposición",
+    "no cabe recurso alguno",
+    "cabe recurso extraordinario de revisión"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 23.2, sin perjuicio del que proceda contra la resolución que ponga fin al procedimiento.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "23",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a23"
+   }
+  },
+  {
+   "id": "l39-lote1-013",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "Como regla general, en los procedimientos iniciados a solicitud del interesado, el silencio administrativo es…",
+   "opciones": [
+    "desestimatorio",
+    "de caducidad",
+    "estimatorio",
+    "nulo"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 24.1, salvo que una norma con rango de ley o de Derecho de la UE o internacional diga lo contrario.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+   }
+  },
+  {
+   "id": "l39-lote1-014",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "¿En cuál de estos procedimientos iniciados a solicitud del interesado el silencio es desestimatorio?",
+   "opciones": [
+    "Licencias de actividad sin norma especial",
+    "Ejercicio del derecho de petición del artículo 29 de la Constitución",
+    "Inscripción en un registro voluntario",
+    "Autorizaciones sin regulación específica"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 24.1: también los que transfieran facultades sobre el dominio o servicio público, los que puedan dañar el medio ambiente y los de responsabilidad patrimonial.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+   }
+  },
+  {
+   "id": "l39-lote1-015",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "En los procedimientos de responsabilidad patrimonial, el silencio es…",
+   "opciones": [
+    "estimatorio",
+    "estimatorio si la reclamación es inferior a 30.000 euros",
+    "desestimatorio",
+    "de caducidad"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 24.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+   }
+  },
+  {
+   "id": "l39-lote1-016",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "En los procedimientos de impugnación de actos y disposiciones, el silencio es como regla general…",
+   "opciones": [
+    "estimatorio",
+    "de caducidad",
+    "positivo si lo resuelve el superior",
+    "desestimatorio"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 24.1, con la excepción del recurso de alzada contra una desestimación por silencio de una solicitud.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+   }
+  },
+  {
+   "id": "l39-lote1-017",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "En un procedimiento sancionador iniciado de oficio, si vence el plazo sin resolución, se produce…",
+   "opciones": [
+    "el silencio estimatorio",
+    "la caducidad",
+    "el silencio desestimatorio",
+    "la prescripción de la infracción"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 25.1 b): caducidad en los procedimientos sancionadores o de intervención susceptibles de producir efectos desfavorables.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "25",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a25"
+   }
+  },
+  {
+   "id": "l39-lote1-018",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "¿Están obligados los interesados a aportar documentos que ya estén en poder de la Administración actuante?",
+   "opciones": [
+    "No",
+    "Sí, siempre",
+    "Solo si son originales",
+    "Solo en procedimientos sancionadores"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 28.2: no estarán obligados a aportar documentos que hayan sido elaborados por cualquier Administración.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "28",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a28"
+   }
+  },
+  {
+   "id": "l39-lote1-019",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "Cuando un plazo se señala por días, sin más precisión, se entiende que son…",
+   "opciones": [
+    "naturales",
+    "hábiles, excluidos domingos y festivos",
+    "laborables, incluidos sábados",
+    "hábiles, excluidos sábados, domingos y festivos"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 30.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "30",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
+   }
+  },
+  {
+   "id": "l39-lote1-020",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "Si el plazo se fija en meses, ¿cuándo concluye?",
+   "opciones": [
+    "El último día del mes de vencimiento",
+    "Treinta días hábiles después",
+    "El día anterior al de la notificación",
+    "El mismo día en que se produjo la notificación, en el mes de vencimiento"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 30.4: se computa desde el día siguiente y concluye el mismo día en el mes o año de vencimiento.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "30",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
+   }
+  },
+  {
+   "id": "l39-lote1-021",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "Cuando el último día de un plazo es inhábil…",
+   "opciones": [
+    "el plazo termina el día anterior",
+    "se prorroga cinco días",
+    "se pierde el trámite",
+    "se prorroga al primer día hábil siguiente"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 30.5.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "30",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
+   }
+  },
+  {
+   "id": "l39-lote1-022",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "Los plazos señalados por horas, salvo disposición en contrario, se entienden…",
+   "opciones": [
+    "hábiles, y no pueden superar las veinticuatro horas",
+    "naturales",
+    "de oficina",
+    "de 9 a 14 horas"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 30.1: son hábiles todas las horas de un día hábil; si superan 24 horas se expresan en días.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "30",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
+   }
+  },
+  {
+   "id": "l39-lote1-023",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "El registro electrónico de cada Administración permite presentar documentos…",
+   "opciones": [
+    "todos los días del año, durante las veinticuatro horas",
+    "en horario de oficina",
+    "solo en días hábiles",
+    "de lunes a sábado"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 31.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "31",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a31"
+   }
+  },
+  {
+   "id": "l39-lote1-024",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "La ampliación de plazos de oficio o a petición de los interesados no puede exceder de…",
+   "opciones": [
+    "la mitad de los plazos",
+    "el doble de los plazos",
+    "diez días",
+    "un mes"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 32.1; debe acordarse antes del vencimiento del plazo y no es recurrible.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "32",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a32"
+   }
+  },
+  {
+   "id": "l39-lote1-025",
+   "ley": "l39",
+   "tema": "actividad",
+   "enunciado": "Con la tramitación de urgencia, los plazos del procedimiento ordinario…",
+   "opciones": [
+    "se reducen a un tercio",
+    "se reducen a la mitad, salvo los de presentación de solicitudes y recursos",
+    "se reducen a diez días",
+    "se suprimen"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 33.1; contra el acuerdo no cabe recurso.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "33",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a33"
+   }
+  },
+  {
+   "id": "l39-lote1-026",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "¿Cómo se producirán los actos administrativos, como regla general?",
+   "opciones": [
+    "Verbalmente",
+    "Por escrito a través de medios electrónicos",
+    "Por escrito en papel",
+    "Mediante edicto"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 36.1, salvo que su naturaleza exija otra forma más adecuada.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "36",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a36"
+   }
+  },
+  {
+   "id": "l39-lote1-027",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "Los actos de las Administraciones sujetos al Derecho Administrativo son…",
+   "opciones": [
+    "ejecutivos cuando son firmes",
+    "ejecutivos tras ser publicados",
+    "ejecutivos con arreglo a lo dispuesto en esta ley",
+    "ejecutivos tras un mes"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 38.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "38",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a38"
+   }
+  },
+  {
+   "id": "l39-lote1-028",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "¿Cuándo pueden tener eficacia retroactiva los actos administrativos?",
+   "opciones": [
+    "Nunca",
+    "Siempre que lo decida el órgano",
+    "Solo en materia tributaria",
+    "Cuando se dicten en sustitución de actos anulados y cuando produzcan efectos favorables al interesado"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 39.3, siempre que los supuestos de hecho existieran ya y no se lesionen derechos de terceros.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "39",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a39"
+   }
+  },
+  {
+   "id": "l39-lote1-029",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "¿En qué plazo debe cursarse la notificación desde que se dicta el acto?",
+   "opciones": [
+    "10 días",
+    "5 días",
+    "15 días",
+    "1 mes"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 40.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "40",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a40"
+   }
+  },
+  {
+   "id": "l39-lote1-030",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "Si en una notificación en papel nadie se hace cargo, se repite el intento…",
+   "opciones": [
+    "el día siguiente a la misma hora",
+    "en el plazo de diez días",
+    "no se repite: se publica en el BOE",
+    "dentro de los tres días siguientes, en una hora distinta"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 42.2: con al menos tres horas de diferencia entre ambos intentos.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "42",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+   }
+  },
+  {
+   "id": "l39-lote1-031",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "¿Qué diferencia mínima debe haber entre los dos intentos de notificación en papel?",
+   "opciones": [
+    "Una hora",
+    "Tres horas",
+    "Dos horas",
+    "Seis horas"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 42.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "42",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a42"
+   }
+  },
+  {
+   "id": "l39-lote1-032",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "Una notificación electrónica se entiende rechazada cuando pasan sin acceder a su contenido…",
+   "opciones": [
+    "5 días hábiles",
+    "10 días naturales",
+    "15 días naturales",
+    "1 mes"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 43.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "43",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a43"
+   }
+  },
+  {
+   "id": "l39-lote1-033",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "Cuando la notificación ha sido infructuosa, se hace mediante anuncio en…",
+   "opciones": [
+    "el Boletín Oficial del Estado",
+    "el tablón del Ayuntamiento",
+    "el diario oficial de la Comunidad",
+    "la sede electrónica del órgano"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 44.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "44",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a44"
+   }
+  },
+  {
+   "id": "l39-lote1-034",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "¿Cuál de estos es un supuesto de nulidad de pleno derecho?",
+   "opciones": [
+    "Un acto con un defecto de forma que no causa indefensión",
+    "Un acto dictado fuera de plazo",
+    "Un acto dictado por un órgano manifiestamente incompetente por razón de la materia o del territorio",
+    "Un acto con un error aritmético"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 47.1 b).",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "47",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47"
+   }
+  },
+  {
+   "id": "l39-lote1-035",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "¿Cuál de estos NO es causa de nulidad de pleno derecho del artículo 47.1?",
+   "opciones": [
+    "Que tenga un contenido imposible",
+    "Que sea constitutivo de infracción penal",
+    "Que se dicte prescindiendo total y absolutamente del procedimiento",
+    "Que incurra en desviación de poder"
+   ],
+   "correcta": 3,
+   "explicacion": "La desviación de poder es causa de anulabilidad (art. 48.1).",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "47",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a47"
+   }
+  },
+  {
+   "id": "l39-lote1-036",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "Las actuaciones administrativas realizadas fuera del tiempo establecido…",
+   "opciones": [
+    "son nulas de pleno derecho",
+    "son siempre anulables",
+    "son inexistentes",
+    "solo implican anulabilidad cuando lo imponga la naturaleza del término o plazo"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 48.3.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "48",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48"
+   }
+  },
+  {
+   "id": "l39-lote1-037",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "Un defecto de forma solo determina la anulabilidad cuando…",
+   "opciones": [
+    "lo alegue el interesado",
+    "se produzca en un procedimiento sancionador",
+    "lo declare un juez",
+    "el acto carezca de los requisitos formales indispensables para su fin o dé lugar a indefensión"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 48.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "48",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48"
+   }
+  },
+  {
+   "id": "l39-lote1-038",
+   "ley": "l39",
+   "tema": "actos",
+   "enunciado": "¿Qué actos puede convalidar la Administración?",
+   "opciones": [
+    "Los anulables, subsanando sus vicios",
+    "Los nulos",
+    "Los inexistentes",
+    "Ninguno"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 52.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "52",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a52"
+   }
+  },
+  {
+   "id": "l39-lote1-039",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "Los procedimientos pueden iniciarse…",
+   "opciones": [
+    "solo de oficio",
+    "de oficio o a solicitud del interesado",
+    "solo a solicitud del interesado",
+    "a solicitud de cualquier ciudadano"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 54.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "54",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a54"
+   }
+  },
+  {
+   "id": "l39-lote1-040",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "¿Cuál de estas NO es una forma de iniciación de oficio según el artículo 58?",
+   "opciones": [
+    "Solicitud del interesado",
+    "Propia iniciativa",
+    "Orden superior",
+    "Petición razonada de otros órganos"
+   ],
+   "correcta": 0,
+   "explicacion": "De oficio: propia iniciativa, orden superior, petición razonada de otros órganos o denuncia.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "58",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a58"
+   }
+  },
+  {
+   "id": "l39-lote1-041",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "La presentación de una denuncia…",
+   "opciones": [
+    "confiere por sí sola la condición de interesado",
+    "no confiere por sí sola la condición de interesado",
+    "obliga a iniciar el procedimiento",
+    "exige abogado"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 62.5.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "62",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a62"
+   }
+  },
+  {
+   "id": "l39-lote1-042",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "Si una solicitud no reúne los requisitos, se requiere al interesado para que la subsane en…",
+   "opciones": [
+    "5 días",
+    "15 días",
+    "1 mes",
+    "10 días"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 68.1, con la indicación de que, si no lo hace, se le tendrá por desistido.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "68",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
+   }
+  },
+  {
+   "id": "l39-lote1-043",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "El plazo de subsanación de una solicitud puede ampliarse hasta…",
+   "opciones": [
+    "10 días más",
+    "15 días más",
+    "5 días más, salvo en procedimientos selectivos o de concurrencia competitiva",
+    "no puede ampliarse"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 68.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "68",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a68"
+   }
+  },
+  {
+   "id": "l39-lote1-044",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "El documento por el que el interesado manifiesta, bajo su responsabilidad, que cumple los requisitos para ejercer un derecho es…",
+   "opciones": [
+    "la comunicación",
+    "la solicitud",
+    "la declaración responsable",
+    "el poder apud acta"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 69.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "69",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a69"
+   }
+  },
+  {
+   "id": "l39-lote1-045",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "Salvo que la norma fije otro, los trámites que deban cumplir los interesados se realizarán en el plazo de…",
+   "opciones": [
+    "5 días",
+    "15 días",
+    "10 días",
+    "20 días"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 73.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "73",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a73"
+   }
+  },
+  {
+   "id": "l39-lote1-046",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "¿Hasta cuándo pueden los interesados aducir alegaciones?",
+   "opciones": [
+    "Hasta la propuesta de resolución",
+    "En cualquier momento anterior al trámite de audiencia",
+    "Solo en los diez primeros días",
+    "Hasta la resolución"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 76.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "76",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a76"
+   }
+  },
+  {
+   "id": "l39-lote1-047",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "El período de prueba ordinario tiene una duración…",
+   "opciones": [
+    "no superior a 30 días ni inferior a 10",
+    "no inferior a 5 días ni superior a 15",
+    "de 20 días",
+    "no superior a 2 meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 77.2; cabe un período extraordinario de hasta diez días.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "77",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a77"
+   }
+  },
+  {
+   "id": "l39-lote1-048",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "Salvo disposición expresa, los informes son…",
+   "opciones": [
+    "facultativos y no vinculantes",
+    "preceptivos y vinculantes",
+    "preceptivos y no vinculantes",
+    "facultativos y vinculantes"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 80.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "80",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a80"
+   }
+  },
+  {
+   "id": "l39-lote1-049",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "¿En qué plazo deben emitirse los informes, salvo que se fije otro?",
+   "opciones": [
+    "5 días",
+    "15 días",
+    "10 días",
+    "1 mes"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 80.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "80",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a80"
+   }
+  },
+  {
+   "id": "l39-lote1-050",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "El trámite de audiencia dura…",
+   "opciones": [
+    "no menos de 5 ni más de 10 días",
+    "20 días",
+    "no menos de 10 ni más de 15 días",
+    "1 mes"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 82.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "82",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a82"
+   }
+  },
+  {
+   "id": "l39-lote1-051",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "El plazo de información pública no puede ser inferior a…",
+   "opciones": [
+    "10 días",
+    "20 días",
+    "15 días",
+    "30 días"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 83.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "83",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a83"
+   }
+  },
+  {
+   "id": "l39-lote1-052",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "¿Cuál de estas NO es una forma de terminación del procedimiento según el artículo 84?",
+   "opciones": [
+    "La resolución",
+    "El desistimiento",
+    "La prescripción",
+    "La caducidad"
+   ],
+   "correcta": 2,
+   "explicacion": "Pone fin al procedimiento la resolución, el desistimiento, la renuncia, la declaración de caducidad y la imposibilidad material de continuarlo.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "84",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a84"
+   }
+  },
+  {
+   "id": "l39-lote1-053",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "En un procedimiento sancionador con sanción solo pecuniaria, el pago voluntario y el reconocimiento de responsabilidad dan derecho a reducciones de…",
+   "opciones": [
+    "al menos el 10 % cada una",
+    "al menos el 20 % cada una, acumulables",
+    "el 50 % en total",
+    "el 30 % solo por pronto pago"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 85.3.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "85",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a85"
+   }
+  },
+  {
+   "id": "l39-lote1-054",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "En los procedimientos iniciados a solicitud del interesado, se produce la caducidad cuando se paraliza por causa imputable a él y, tras advertirle, pasan…",
+   "opciones": [
+    "tres meses",
+    "un mes",
+    "seis meses",
+    "un año"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 95.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "95",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a95"
+   }
+  },
+  {
+   "id": "l39-lote1-055",
+   "ley": "l39",
+   "tema": "procedimiento",
+   "enunciado": "En la tramitación simplificada, el procedimiento debe resolverse en…",
+   "opciones": [
+    "10 días",
+    "15 días",
+    "3 meses",
+    "30 días"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 96.6, desde el día siguiente a la notificación del acuerdo de tramitación simplificada.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "96",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a96"
+   }
+  },
+  {
+   "id": "l39-lote1-056",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "Para declarar de oficio la nulidad de un acto, la Administración necesita…",
+   "opciones": [
+    "el previo dictamen favorable del Consejo de Estado u órgano consultivo equivalente",
+    "una sentencia judicial",
+    "el acuerdo del Consejo de Ministros",
+    "el consentimiento del interesado"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 106.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "106",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a106"
+   }
+  },
+  {
+   "id": "l39-lote1-057",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "¿En qué plazo puede declararse lesivo un acto favorable anulable?",
+   "opciones": [
+    "4 años desde que se dictó",
+    "1 año",
+    "2 años",
+    "sin límite"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 107.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "107",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a107"
+   }
+  },
+  {
+   "id": "l39-lote1-058",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "¿Cuándo pueden rectificarse los errores materiales, de hecho o aritméticos?",
+   "opciones": [
+    "En el plazo de un mes",
+    "En cualquier momento",
+    "Hasta que el acto sea firme",
+    "En el plazo de cuatro años"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 109.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "109",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a109"
+   }
+  },
+  {
+   "id": "l39-lote1-059",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "¿Qué recursos administrativos regula la ley contra resoluciones y actos de trámite cualificados?",
+   "opciones": [
+    "Alzada y potestativo de reposición",
+    "Súplica y apelación",
+    "Casación y amparo",
+    "Reposición y casación"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 112.1; además, el extraordinario de revisión.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "112",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a112"
+   }
+  },
+  {
+   "id": "l39-lote1-060",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "El error en la calificación del recurso por parte del recurrente…",
+   "opciones": [
+    "lo hace inadmisible",
+    "obliga a presentarlo de nuevo",
+    "supone desistimiento",
+    "no será obstáculo para su tramitación si se deduce su verdadero carácter"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 115.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "115",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a115"
+   }
+  },
+  {
+   "id": "l39-lote1-061",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "Si se solicita la suspensión de la ejecución al recurrir y no se resuelve en un mes…",
+   "opciones": [
+    "se entiende denegada",
+    "se entiende desistida",
+    "se eleva al superior",
+    "se entiende suspendida la ejecución"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 117.3.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "117",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a117"
+   }
+  },
+  {
+   "id": "l39-lote1-062",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "El recurso de alzada procede contra…",
+   "opciones": [
+    "actos que ponen fin a la vía administrativa",
+    "actos firmes",
+    "disposiciones generales",
+    "resoluciones y actos que no ponen fin a la vía administrativa"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 121.1; se resuelve por el órgano superior jerárquico del que lo dictó.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "121",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121"
+   }
+  },
+  {
+   "id": "l39-lote1-063",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "El recurso de alzada puede interponerse ante…",
+   "opciones": [
+    "el órgano que dictó el acto o el competente para resolverlo",
+    "solo el órgano superior",
+    "el Defensor del Pueblo",
+    "cualquier registro, pero solo dirigido al Ministro"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 121.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "121",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a121"
+   }
+  },
+  {
+   "id": "l39-lote1-064",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "Si el acto es expreso, el plazo para interponer recurso de alzada es de…",
+   "opciones": [
+    "1 mes",
+    "10 días",
+    "15 días",
+    "3 meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 122.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "122",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
+   }
+  },
+  {
+   "id": "l39-lote1-065",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "El plazo máximo para dictar y notificar la resolución del recurso de alzada es de…",
+   "opciones": [
+    "3 meses",
+    "1 mes",
+    "2 meses",
+    "6 meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 122.2: pasado ese plazo sin resolución, se puede entender desestimado, salvo el supuesto del 24.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "122",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
+   }
+  },
+  {
+   "id": "l39-lote1-066",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "Contra la resolución de un recurso de alzada…",
+   "opciones": [
+    "cabe recurso de reposición",
+    "cabe un segundo recurso de alzada",
+    "no cabe ningún otro recurso administrativo, salvo el extraordinario de revisión",
+    "cabe recurso de súplica"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 122.3.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "122",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
+   }
+  },
+  {
+   "id": "l39-lote1-067",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "El recurso de reposición se interpone…",
+   "opciones": [
+    "obligatoriamente ante el superior jerárquico",
+    "obligatoriamente antes de ir al juzgado",
+    "potestativamente ante el mismo órgano que dictó el acto",
+    "ante el Consejo de Estado"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 123.1: contra actos que ponen fin a la vía administrativa.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "123",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a123"
+   }
+  },
+  {
+   "id": "l39-lote1-068",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "El plazo máximo para dictar y notificar la resolución del recurso de reposición es de…",
+   "opciones": [
+    "1 mes",
+    "15 días",
+    "2 meses",
+    "3 meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 124.2.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "124",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a124"
+   }
+  },
+  {
+   "id": "l39-lote1-069",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "Contra la resolución de un recurso de reposición…",
+   "opciones": [
+    "puede interponerse otra vez reposición",
+    "cabe alzada",
+    "no puede interponerse de nuevo dicho recurso",
+    "cabe súplica"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 124.3.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "124",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a124"
+   }
+  },
+  {
+   "id": "l39-lote1-070",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "El recurso extraordinario de revisión procede contra…",
+   "opciones": [
+    "actos de trámite",
+    "actos no notificados",
+    "disposiciones generales",
+    "actos firmes en vía administrativa"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 125.1, por las causas tasadas que enumera.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "125",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a125"
+   }
+  },
+  {
+   "id": "l39-lote1-071",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "Si el recurso extraordinario de revisión se basa en un error de hecho que resulte de los documentos del expediente, el plazo es de…",
+   "opciones": [
+    "3 meses",
+    "4 años desde la notificación de la resolución",
+    "1 año",
+    "sin plazo"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 125.2; en los demás casos, tres meses desde que se conocen los documentos o la sentencia es firme.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "125",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a125"
+   }
+  },
+  {
+   "id": "l39-lote1-072",
+   "ley": "l39",
+   "tema": "revision",
+   "enunciado": "Si pasan tres meses desde que se interpuso el recurso extraordinario de revisión sin resolución…",
+   "opciones": [
+    "se entiende estimado",
+    "se entiende desestimado",
+    "caduca",
+    "se eleva al Consejo de Estado"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 126.3.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "126",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a126"
+   }
+  },
+  {
+   "id": "l39-lote1-073",
+   "ley": "l39",
+   "tema": "normas",
+   "enunciado": "¿Cuál de estos NO es un principio de buena regulación del artículo 129?",
+   "opciones": [
+    "Necesidad",
+    "Jerarquía",
+    "Proporcionalidad",
+    "Eficiencia"
+   ],
+   "correcta": 1,
+   "explicacion": "Necesidad, eficacia, proporcionalidad, seguridad jurídica, transparencia y eficiencia.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "129",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a129"
+   }
+  },
+  {
+   "id": "l39-lote1-074",
+   "ley": "l39",
+   "tema": "normas",
+   "enunciado": "Las Administraciones hacen público cada año el…",
+   "opciones": [
+    "Plan Anual de Contratación",
+    "Programa de Gobierno",
+    "Libro Blanco Legislativo",
+    "Plan Anual Normativo"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 132.1: con las iniciativas legales o reglamentarias que vayan a aprobarse el año siguiente.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "132",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a132"
+   }
+  },
+  {
+   "id": "l39-lote1-075",
+   "ley": "l39",
+   "tema": "normas",
+   "enunciado": "Antes de elaborar un proyecto de ley o reglamento se sustancia…",
+   "opciones": [
+    "una información pública obligatoria de dos meses",
+    "un referéndum consultivo",
+    "un dictamen del Consejo de Estado en todo caso",
+    "una consulta pública a través del portal web de la Administración"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 133.1.",
+   "fuente": {
+    "norma": "Ley 39/2015, del Procedimiento Administrativo Común",
+    "id": "BOE-A-2015-10565",
+    "articulo": "133",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a133"
+   }
+  }
+ ]
+}

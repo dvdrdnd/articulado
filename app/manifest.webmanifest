@@ -1,0 +1,12 @@
+{
+  "name": "Articulado · Tests de oposiciones",
+  "short_name": "Articulado",
+  "description": "Legislación de oposiciones en tipo test, con repasos espaciados y simulacros con penalización.",
+  "lang": "es", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#ffffff", "theme_color": "#8c1d2f",
+  "icons": [
+    {"src": "iconos/icono-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "iconos/icono-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "iconos/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

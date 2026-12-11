@@ -1,0 +1,81 @@
+/* VOICE: directo y serio, como un buen preparador de oposiciones
+   IDEA: la hoja de respuestas del ejercicio y el artículo de la ley: tinta negra, granate de las Cortes, nada sobrante
+   PICTURE: la propia pregunta y la nota que sacarías hoy
+   COLOUR and TYPE: blanco, tinta, granate #8c1d2f solo para la acción principal y el foco; verde y rojo solo para acierto y fallo; Public Sans
+   LAYOUT: una columna de 640 px, una acción principal por pantalla */
+:root{color-scheme:light dark;--tinta:light-dark(#121820,#eef2f7);--suave:light-dark(#566170,#a9b4c2);--fondo:light-dark(#ffffff,#0e141c);--capa:light-dark(#eef1f5,#1a2330);--linea:light-dark(#d5dbe3,#2c3848);--acento:light-dark(#8c1d2f,#ff9fae);--sobre-acento:light-dark(#ffffff,#0e141c);--ok:light-dark(#11703a,#5fd08f);--mal:light-dark(#b3261e,#ff8a80);--okf:light-dark(#e8f5ed,#12301f);--malf:light-dark(#fbecea,#3a1714);--r:10px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@font-face{font-family:"Public Sans";font-weight:400;font-display:swap;src:url(fuentes/public-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:"Public Sans";font-weight:700;font-display:swap;src:url(fuentes/public-sans-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:"Public Sans";font-weight:800;font-display:swap;src:url(fuentes/public-sans-latin-800-normal.woff2) format('woff2')}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.5 "Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo)}
+header,main,footer{max-width:640px;margin:0 auto;padding:16px 20px}
+header{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--linea)}
+.marca{font-weight:800;font-size:22px;letter-spacing:-.02em}
+.permiso,.nota,.sub,footer{color:var(--suave)}
+footer{font-size:14px;border-top:1px solid var(--linea);margin-top:32px}
+h2{font-size:19px;margin:0 0 8px}
+.listo{padding:24px 0 8px}
+.etq{margin:0;color:var(--suave)}
+.cifra{font-size:56px;font-weight:800;line-height:1.1;margin:4px 0;letter-spacing:-.03em}
+button{font:inherit;min-height:48px;border-radius:var(--r);cursor:pointer;transition:background-color .15s,border-color .15s}
+.principal{display:block;width:100%;background:var(--acento);color:var(--sobre-acento);border:0;font-weight:700;padding:12px 16px;margin-top:16px}
+.principal:hover{filter:brightness(.9)}
+.secundario{display:block;width:100%;background:var(--fondo);color:var(--acento);border:1px solid var(--linea);padding:12px 16px;margin-top:12px}
+.secundario:hover{border-color:var(--acento)}
+.sub{margin:8px 0 0;font-size:15px}
+.bloque{margin-top:32px}
+label{display:block;margin-bottom:8px}
+input[type=date]{font:inherit;min-height:48px;padding:8px 12px;border:1px solid var(--linea);border-radius:var(--r)}
+.temas{list-style:none;padding:0;margin:0}
+.temas li{display:grid;grid-template-columns:1fr 120px 48px;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--capa);font-size:15px}
+.barra{height:8px;background:var(--capa);border-radius:4px;overflow:hidden}.barra i{display:block;height:100%;background:var(--acento)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.cab{display:flex;justify-content:space-between;align-items:center;color:var(--suave);font-size:15px;gap:12px}
+.volver{background:none;border:0;color:var(--acento);padding:0 8px 0 0}
+.enunciado{font-size:21px;line-height:1.4;margin:20px 0}
+.opciones{display:grid;gap:10px}
+.opcion{text-align:left;background:var(--fondo);border:1px solid var(--linea);padding:12px 14px;color:var(--tinta)}
+.opcion b{display:inline-block;width:1.4em;color:var(--suave)}
+.opcion:hover:not(:disabled){border-color:var(--acento)}
+.opcion.ok{border:2px solid var(--ok);background:var(--okf)}.opcion.mal{border:2px solid var(--mal);background:var(--malf)}
+.opcion:disabled{cursor:default;color:var(--tinta)}
+.txt-ok{color:var(--ok);font-weight:700}.txt-mal{color:var(--mal);font-weight:700}
+.fuente{font-size:15px}a{color:var(--acento)}
+.fallo{border-top:1px solid var(--capa);padding:8px 0}
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+
+*{min-width:0}body{overflow-x:clip}@media (prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Simulacro: misma disposición que la pantalla del examen de la DGT (imagen a la izquierda, rejilla de 30 abajo), con estilo propio */
+body.modo-examen main,body.modo-examen header,body.modo-examen footer{max-width:1040px}
+.ex-cab{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;color:var(--suave);border-bottom:1px solid var(--linea);padding-bottom:10px}
+.ex-cab b{color:var(--tinta);font-variant-numeric:tabular-nums}
+.ex-cuerpo{display:grid;gap:20px;margin:20px 0}
+@media (min-width:760px){.ex-cuerpo:has(.ex-img){grid-template-columns:300px 1fr}}
+.ex-img{margin:0}.ex-img img{width:100%;border-radius:var(--r);border:1px solid var(--linea)}
+.ex-enun{font-size:21px;line-height:1.4;margin:0 0 16px}.ex-n{color:var(--acento);font-weight:800;margin-right:4px}
+.ex-ops{display:grid;gap:10px}
+.ex-op{display:flex;gap:14px;align-items:center;text-align:left;background:var(--fondo);border:1px solid var(--linea);padding:10px 14px;color:var(--tinta)}
+.ex-letra{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid var(--linea);font-weight:700;color:var(--suave)}
+.ex-op.sel{border-color:var(--acento)}.ex-op.sel .ex-letra{background:var(--acento);border-color:var(--acento);color:var(--sobre-acento)}
+.ex-op.ok{border:2px solid var(--ok);background:var(--okf)}.ex-op.mal{border:2px solid var(--mal);background:var(--malf)}
+.ex-op:disabled{cursor:default;color:var(--tinta)}
+.ex-expl{margin-top:12px}
+.ex-nav{display:grid;grid-template-columns:64px 1fr 1fr;gap:10px;margin-top:20px}.ex-nav button{margin:0}
+.ex-rejilla{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;padding:14px;background:var(--capa);border-radius:var(--r)}
+@media (min-width:760px){.ex-rejilla{grid-template-columns:repeat(15,1fr)}}
+.ex-num{min-height:44px;padding:0;background:var(--fondo);border:1px solid var(--linea);color:var(--suave);font-variant-numeric:tabular-nums}
+.ex-num.n-si{background:var(--linea);color:var(--tinta)}.ex-num.actual{outline:2px solid var(--acento);outline-offset:1px}
+.ex-num.n-ok{background:var(--okf);border-color:var(--ok);color:var(--ok)}.ex-num.n-mal{background:var(--malf);border-color:var(--mal);color:var(--mal)}
+.ex-leyenda{font-size:14px;color:var(--suave);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ex-leyenda i{display:inline-block;width:28px;height:12px;border:1px solid var(--linea);background:var(--fondo)}.ex-leyenda i.n-si{background:var(--linea)}.ex-leyenda i.n-ok{background:var(--okf);border-color:var(--ok)}.ex-leyenda i.n-mal{background:var(--malf);border-color:var(--mal)}
+.doble{display:inline-block;font-size:13px;font-weight:700;color:var(--acento);border:1px solid var(--acento);border-radius:6px;padding:0 6px;vertical-align:middle}
+
+.cifra .de{font-size:20px;font-weight:600;color:var(--suave);letter-spacing:0}
+.ex-num.n-blanco{background:var(--fondo);border-style:dashed}.ex-leyenda i.n-blanco{border-style:dashed}
+.ex-letra{text-transform:none}
+h1.marca{margin:0}
+
+h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:20px 0 12px}.boton{text-align:center;text-decoration:none}.lista-op{list-style:none;padding-left:0}.lista-op li{padding:6px 0}details{margin:16px 0;border:1px solid var(--linea);border-radius:var(--r);padding:12px 14px}summary{cursor:pointer;font-weight:700;min-height:28px}main ul,main ol{padding-left:1.2em}main li{padding:4px 0}.marca{color:var(--tinta);text-decoration:none}.test>li{padding:10px 0;border-bottom:1px solid var(--linea)}.tests{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.tests a{display:inline-block;padding:10px 14px;border:1px solid var(--linea);border-radius:var(--r);min-height:44px}

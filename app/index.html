@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articulado · Tests de oposiciones por ley, con repasos espaciados</title>
+<meta name="claude:search" content="Aplicación para preparar la legislación de las oposiciones, empezando por la Constitución Española, con preguntas tipo test de cuatro opciones. Repasa con repetición espaciada como Anki, hace simulacros cronometrados con penalización de un tercio por fallo y estima la nota. Diseño sobrio en blanco, tinta y granate.">
+<meta name="description" content="Practica la parte de legislación de tu oposición con preguntas tipo test actualizadas al texto vigente de cada ley, repasos espaciados y simulacros con penalización.">
+<link rel="stylesheet" href="estilo.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#8c1d2f">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+</head>
+<body>
+<header><h1 class="marca">Articulado</h1><span class="permiso" id="oposicion">Oposiciones</span></header>
+<main id="vista"><p>Cargando preguntas…</p></main>
+<footer><p id="actualizado"></p><p>Preguntas propias redactadas a partir de las leyes publicadas en el BOE. No somos un organismo oficial ni tenemos relación con ningún tribunal de oposiciones.</p><p><a href="../legal/">Aviso legal, condiciones y privacidad</a></p></footer>
+<script src="https://cuentas-avisadero.pages.dev/cuentas.js"></script>
+<script src="fsrs.js"></script>
+<script src="app.js"></script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
+</body>
+</html>
