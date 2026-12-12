@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "leyes": {
   "ce": {
    "nombre": "Constitución Española",
@@ -32,6 +32,31 @@
     "normas": "Iniciativa legislativa y potestad reglamentaria"
    }
   },
+  "l40": {
+   "nombre": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+   "id": "BOE-A-2015-10566",
+   "leido": "2026-12-12",
+   "temas": {
+    "general": "Ámbito y principios generales",
+    "organos": "Órganos administrativos y competencia",
+    "colegiados": "Órganos colegiados",
+    "abstencion": "Abstención y recusación",
+    "sancionadora": "Potestad sancionadora",
+    "responsabilidad": "Responsabilidad patrimonial"
+   }
+  },
+  "trebep": {
+   "nombre": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+   "id": "BOE-A-2015-11719",
+   "leido": "2026-12-12",
+   "temas": {
+    "clases": "Ámbito y clases de personal",
+    "derechos": "Derechos, deberes y código de conducta",
+    "acceso": "Acceso y grupos de clasificación",
+    "situaciones": "Situaciones administrativas",
+    "disciplina": "Régimen disciplinario"
+   }
+  },
   "psico": {
    "nombre": "Psicotécnicos de aptitudes",
    "id": "generador",
@@ -52,7 +77,9 @@
    "nombre": "Auxiliar Administrativo del Estado",
    "leyes": [
     "ce",
-    "l39"
+    "l39",
+    "l40",
+    "trebep"
    ],
    "examen": {
     "preguntas": 30,
@@ -5335,6 +5362,2306 @@
     "id": "BOE-A-2015-10565",
     "articulo": "133",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a133"
+   }
+  },
+  {
+   "id": "l40-lote1-001",
+   "ley": "l40",
+   "tema": "general",
+   "enunciado": "¿Cuál de estos NO forma parte del sector público según el artículo 2.1 de la Ley 40/2015?",
+   "opciones": [
+    "La Administración General del Estado",
+    "Las Cortes Generales",
+    "Las entidades que integran la Administración Local",
+    "El sector público institucional"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 2.1: AGE, Administraciones de las comunidades autónomas, entidades locales y sector público institucional.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a2"
+   }
+  },
+  {
+   "id": "l40-lote1-002",
+   "ley": "l40",
+   "tema": "general",
+   "enunciado": "Las universidades públicas se rigen…",
+   "opciones": [
+    "por su normativa específica y supletoriamente por la Ley 40/2015",
+    "íntegramente por la Ley 40/2015",
+    "solo por la legislación laboral",
+    "por el Derecho privado"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 2.2 c).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a2"
+   }
+  },
+  {
+   "id": "l40-lote1-003",
+   "ley": "l40",
+   "tema": "general",
+   "enunciado": "¿Tienen la consideración de Administraciones Públicas las entidades de derecho privado vinculadas a una Administración?",
+   "opciones": [
+    "Sí, siempre",
+    "No",
+    "Solo si ejercen potestades administrativas",
+    "Solo las fundaciones"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 2.3: solo AGE, comunidades autónomas, entidades locales y los organismos públicos y entidades de derecho público del 2.2 a).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a2"
+   }
+  },
+  {
+   "id": "l40-lote1-004",
+   "ley": "l40",
+   "tema": "general",
+   "enunciado": "¿Cuál de estos NO es uno de los principios con los que actúan las Administraciones según el artículo 3.1, primer párrafo?",
+   "opciones": [
+    "Eficacia",
+    "Autonomía financiera",
+    "Jerarquía",
+    "Desconcentración"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 3.1: eficacia, jerarquía, descentralización, desconcentración y coordinación.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3"
+   }
+  },
+  {
+   "id": "l40-lote1-005",
+   "ley": "l40",
+   "tema": "general",
+   "enunciado": "Según el artículo 3.2, las Administraciones se relacionan entre sí…",
+   "opciones": [
+    "por correo certificado",
+    "a través de medios electrónicos",
+    "mediante comunicaciones en papel",
+    "por la vía que elija cada una"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 3.2: medios electrónicos que aseguren la interoperabilidad y seguridad.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3"
+   }
+  },
+  {
+   "id": "l40-lote1-006",
+   "ley": "l40",
+   "tema": "general",
+   "enunciado": "Cada Administración Pública del artículo 2 actúa para el cumplimiento de sus fines con…",
+   "opciones": [
+    "varias personalidades jurídicas",
+    "personalidad jurídica delegada",
+    "sin personalidad jurídica",
+    "personalidad jurídica única"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 3.4.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a3"
+   }
+  },
+  {
+   "id": "l40-lote1-007",
+   "ley": "l40",
+   "tema": "general",
+   "enunciado": "Cuando una Administración limita el ejercicio de derechos para desarrollar una actividad, debe elegir…",
+   "opciones": [
+    "la medida más eficaz",
+    "la medida más barata",
+    "la medida menos restrictiva",
+    "la que prefiera el interesado"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 4.1: principio de proporcionalidad y medida menos restrictiva.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "4",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a4"
+   }
+  },
+  {
+   "id": "l40-lote1-008",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "¿Qué unidades tienen la consideración de órganos administrativos?",
+   "opciones": [
+    "Las que tengan atribuidas funciones con efectos jurídicos frente a terceros o cuya actuación sea preceptiva",
+    "Todas las unidades de una Administración",
+    "Solo las de rango de Dirección General o superior",
+    "Las que tengan presupuesto propio"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 5.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a5"
+   }
+  },
+  {
+   "id": "l40-lote1-009",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "¿Cuál de estos NO es un requisito mínimo para crear un órgano administrativo según el artículo 5.3?",
+   "opciones": [
+    "Aprobación por las Cortes Generales",
+    "Determinar su integración y dependencia jerárquica",
+    "Delimitar sus funciones y competencias",
+    "Dotarlo de los créditos necesarios"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 5.3.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a5"
+   }
+  },
+  {
+   "id": "l40-lote1-010",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "La competencia de los órganos administrativos es…",
+   "opciones": [
+    "renunciable",
+    "irrenunciable",
+    "delegable siempre",
+    "transferible a particulares"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 8.1, salvo delegación o avocación en los términos legales.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "8",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a8"
+   }
+  },
+  {
+   "id": "l40-lote1-011",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "¿Cuál de estas figuras SÍ altera la titularidad de la competencia?",
+   "opciones": [
+    "Ninguna de las anteriores",
+    "La delegación de competencias",
+    "La encomienda de gestión",
+    "La delegación de firma"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 8.1: ni la delegación, ni la encomienda, ni la delegación de firma ni la suplencia alteran la titularidad.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "8",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a8"
+   }
+  },
+  {
+   "id": "l40-lote1-012",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "Si una norma atribuye una competencia a una Administración sin decir qué órgano la ejerce, corresponde…",
+   "opciones": [
+    "al órgano superior",
+    "al Consejo de Ministros",
+    "a la Secretaría General Técnica",
+    "a los órganos inferiores competentes por razón de materia y territorio"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 8.3; si hay varios inferiores competentes, al superior jerárquico común.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "8",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a8"
+   }
+  },
+  {
+   "id": "l40-lote1-013",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "¿Cuál de estas competencias NO puede delegarse nunca?",
+   "opciones": [
+    "La de resolver un procedimiento antes de emitir un informe preceptivo",
+    "La adopción de disposiciones de carácter general",
+    "La de firma de notificaciones",
+    "La de instrucción de expedientes"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 9.2 b).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9"
+   }
+  },
+  {
+   "id": "l40-lote1-014",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "¿Puede delegarse la resolución de recursos en el mismo órgano que dictó el acto recurrido?",
+   "opciones": [
+    "Sí",
+    "No",
+    "Solo en recursos de reposición",
+    "Solo con autorización del ministro"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 9.2 c).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9"
+   }
+  },
+  {
+   "id": "l40-lote1-015",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "Las delegaciones de competencias y su revocación…",
+   "opciones": [
+    "no necesitan publicarse",
+    "se notifican solo a los interesados",
+    "se publican en el tablón del órgano",
+    "deben publicarse en el boletín oficial que corresponda"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 9.3: BOE, boletín de la comunidad autónoma o de la provincia.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9"
+   }
+  },
+  {
+   "id": "l40-lote1-016",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "Las resoluciones dictadas por delegación se consideran dictadas por…",
+   "opciones": [
+    "el órgano delegante",
+    "el órgano delegado",
+    "el superior de ambos",
+    "el ministro"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 9.4.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9"
+   }
+  },
+  {
+   "id": "l40-lote1-017",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "¿Se pueden delegar las competencias que se ejercen por delegación?",
+   "opciones": [
+    "Sí, libremente",
+    "No, salvo autorización expresa de una ley",
+    "Sí, con autorización del superior",
+    "Solo una vez"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 9.5.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9"
+   }
+  },
+  {
+   "id": "l40-lote1-018",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "La delegación de competencias es revocable…",
+   "opciones": [
+    "solo al cabo de un año",
+    "en cualquier momento por el órgano que la confirió",
+    "solo por el superior jerárquico",
+    "nunca"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 9.6.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9"
+   }
+  },
+  {
+   "id": "l40-lote1-019",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "¿Qué figura permite a un órgano superior asumir un asunto que corresponde a un órgano dependiente?",
+   "opciones": [
+    "Delegación",
+    "Encomienda de gestión",
+    "Avocación",
+    "Suplencia"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 10.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a10"
+   }
+  },
+  {
+   "id": "l40-lote1-020",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "Contra el acuerdo de avocación…",
+   "opciones": [
+    "cabe recurso de alzada",
+    "cabe recurso de reposición",
+    "cabe recurso contencioso directo",
+    "no cabe recurso, aunque puede impugnarse en el que se interponga contra la resolución del procedimiento"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 10.2.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a10"
+   }
+  },
+  {
+   "id": "l40-lote1-021",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "La encomienda de gestión tiene por objeto…",
+   "opciones": [
+    "el ejercicio de potestades sancionadoras",
+    "actividades de carácter material o técnico",
+    "la resolución de recursos",
+    "la aprobación de reglamentos"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 11.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a11"
+   }
+  },
+  {
+   "id": "l40-lote1-022",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "Cuando la encomienda de gestión se hace entre órganos de distintas Administraciones, se formaliza mediante…",
+   "opciones": [
+    "convenio",
+    "acuerdo verbal",
+    "orden ministerial",
+    "contrato administrativo"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 11.3 b).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a11"
+   }
+  },
+  {
+   "id": "l40-lote1-023",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "En la encomienda de gestión, el órgano o entidad encomendado tiene, respecto de los datos personales, la condición de…",
+   "opciones": [
+    "responsable del tratamiento",
+    "delegado de protección de datos",
+    "tercero",
+    "encargado del tratamiento"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 11.2.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a11"
+   }
+  },
+  {
+   "id": "l40-lote1-024",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "Para que sea válida la delegación de firma…",
+   "opciones": [
+    "debe publicarse en el BOE",
+    "debe notificarse a todos los interesados",
+    "no es necesaria su publicación",
+    "debe aprobarla el Consejo de Ministros"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 12.2: además, no altera la competencia del órgano delegante.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "12",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a12"
+   }
+  },
+  {
+   "id": "l40-lote1-025",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "¿En cuál de estos supuestos NO procede la suplencia según el artículo 13.1?",
+   "opciones": [
+    "Desacuerdo del titular con la resolución",
+    "Vacante",
+    "Ausencia",
+    "Enfermedad"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 13.1: vacante, ausencia, enfermedad, abstención o recusación.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a13"
+   }
+  },
+  {
+   "id": "l40-lote1-026",
+   "ley": "l40",
+   "tema": "organos",
+   "enunciado": "Si no se ha designado suplente, la competencia se ejerce por…",
+   "opciones": [
+    "el funcionario más antiguo",
+    "el secretario general",
+    "nadie hasta que se nombre titular",
+    "quien designe el órgano inmediato superior de quien dependa"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 13.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "13",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a13"
+   }
+  },
+  {
+   "id": "l40-lote1-027",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "¿Quién vela por la legalidad formal y material de las actuaciones de un órgano colegiado?",
+   "opciones": [
+    "El Presidente",
+    "El Secretario",
+    "El miembro de mayor edad",
+    "El Vicepresidente"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 16.2.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "16",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a16"
+   }
+  },
+  {
+   "id": "l40-lote1-028",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "El Secretario de un órgano colegiado…",
+   "opciones": [
+    "puede ser miembro del órgano o una persona al servicio de la Administración",
+    "debe ser siempre miembro del órgano",
+    "debe ser licenciado en Derecho",
+    "lo elige el Pleno por sorteo"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 16.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "16",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a16"
+   }
+  },
+  {
+   "id": "l40-lote1-029",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "Para constituir válidamente un órgano colegiado se requiere la asistencia del Presidente, del Secretario y de…",
+   "opciones": [
+    "un tercio de los miembros",
+    "dos tercios de los miembros",
+    "la mitad, al menos, de los miembros",
+    "todos los miembros"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 17.2, presencial o a distancia, o de quienes les suplan.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17"
+   }
+  },
+  {
+   "id": "l40-lote1-030",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "¿Se puede deliberar sobre un asunto que no figura en el orden del día?",
+   "opciones": [
+    "Nunca",
+    "Sí, si asisten todos los miembros y se declara la urgencia por mayoría",
+    "Sí, si lo decide el Presidente",
+    "Sí, si lo pide un tercio de los miembros"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 17.4.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17"
+   }
+  },
+  {
+   "id": "l40-lote1-031",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "Los acuerdos de los órganos colegiados se adoptan…",
+   "opciones": [
+    "por unanimidad",
+    "por mayoría de votos",
+    "por mayoría de dos tercios",
+    "por decisión del Presidente"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 17.5.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17"
+   }
+  },
+  {
+   "id": "l40-lote1-032",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "Los miembros que votan en contra de un acuerdo…",
+   "opciones": [
+    "responden igual que los demás",
+    "quedan exentos de la responsabilidad que pueda derivarse del acuerdo",
+    "deben dimitir",
+    "no pueden firmar el acta"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 17.6; también quienes se abstienen.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17"
+   }
+  },
+  {
+   "id": "l40-lote1-033",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "Cuando se asiste a distancia, los acuerdos se entienden adoptados…",
+   "opciones": [
+    "donde esté el Secretario",
+    "en el lugar donde tenga la sede el órgano y, en su defecto, donde esté la presidencia",
+    "donde esté la mayoría de los miembros",
+    "en Madrid"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 17.5.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "17",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a17"
+   }
+  },
+  {
+   "id": "l40-lote1-034",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "En los órganos colegiados de la AGE, ¿quién dirime con su voto los empates?",
+   "opciones": [
+    "El Secretario",
+    "El Presidente",
+    "El miembro de mayor antigüedad",
+    "Nadie: se repite la votación"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 19.2 d), salvo en los órganos del artículo 15.2, donde depende de sus normas.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "19",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a19"
+   }
+  },
+  {
+   "id": "l40-lote1-035",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "¿Con qué antelación mínima deben recibir la convocatoria los miembros de un órgano colegiado de la AGE?",
+   "opciones": [
+    "Veinticuatro horas",
+    "Dos días",
+    "Cinco días",
+    "Diez días"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 19.3 a).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "19",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a19"
+   }
+  },
+  {
+   "id": "l40-lote1-036",
+   "ley": "l40",
+   "tema": "colegiados",
+   "enunciado": "En ausencia del Presidente y del Vicepresidente, ¿quién lo sustituye en un órgano colegiado de la AGE?",
+   "opciones": [
+    "El Secretario",
+    "El miembro de mayor edad",
+    "El que elijan los asistentes",
+    "El miembro de mayor jerarquía, antigüedad y edad, por este orden"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 19.2.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "19",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a19"
+   }
+  },
+  {
+   "id": "l40-lote1-037",
+   "ley": "l40",
+   "tema": "abstencion",
+   "enunciado": "¿Hasta qué grado de consanguinidad con un interesado obliga a abstenerse el artículo 23?",
+   "opciones": [
+    "Segundo grado",
+    "Tercer grado",
+    "Sexto grado",
+    "Cuarto grado"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 23.2 b): consanguinidad dentro del cuarto grado o afinidad dentro del segundo.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "23",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a23"
+   }
+  },
+  {
+   "id": "l40-lote1-038",
+   "ley": "l40",
+   "tema": "abstencion",
+   "enunciado": "¿Hasta qué grado de afinidad con un interesado es motivo de abstención?",
+   "opciones": [
+    "Primer grado",
+    "Tercer grado",
+    "Segundo grado",
+    "Cuarto grado"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 23.2 b).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "23",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a23"
+   }
+  },
+  {
+   "id": "l40-lote1-039",
+   "ley": "l40",
+   "tema": "abstencion",
+   "enunciado": "Haber prestado servicios profesionales a una persona interesada es motivo de abstención si fue en los últimos…",
+   "opciones": [
+    "dos años",
+    "seis meses",
+    "cinco años",
+    "diez años"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 23.2 e).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "23",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a23"
+   }
+  },
+  {
+   "id": "l40-lote1-040",
+   "ley": "l40",
+   "tema": "abstencion",
+   "enunciado": "¿Invalida siempre el acto la intervención de quien debía abstenerse?",
+   "opciones": [
+    "Sí, es nulo de pleno derecho",
+    "No necesariamente",
+    "Sí, es anulable",
+    "Solo en procedimientos sancionadores"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 23.4; la no abstención da lugar a la responsabilidad que proceda (23.5).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "23",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a23"
+   }
+  },
+  {
+   "id": "l40-lote1-041",
+   "ley": "l40",
+   "tema": "abstencion",
+   "enunciado": "¿En qué momento pueden los interesados promover la recusación?",
+   "opciones": [
+    "Solo al inicio del procedimiento",
+    "Solo en el trámite de audiencia",
+    "Solo al recurrir la resolución",
+    "En cualquier momento de la tramitación"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 24.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a24"
+   }
+  },
+  {
+   "id": "l40-lote1-042",
+   "ley": "l40",
+   "tema": "abstencion",
+   "enunciado": "Si el recusado niega la causa, el superior resuelve en el plazo de…",
+   "opciones": [
+    "un día",
+    "tres días",
+    "diez días",
+    "quince días"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 24.4.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a24"
+   }
+  },
+  {
+   "id": "l40-lote1-043",
+   "ley": "l40",
+   "tema": "abstencion",
+   "enunciado": "El recusado debe manifestar a su superior si se da o no la causa alegada…",
+   "opciones": [
+    "en tres días",
+    "en cinco días",
+    "en diez días",
+    "en el día siguiente"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 24.3.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a24"
+   }
+  },
+  {
+   "id": "l40-lote1-044",
+   "ley": "l40",
+   "tema": "abstencion",
+   "enunciado": "Contra las resoluciones sobre recusación…",
+   "opciones": [
+    "cabe recurso de alzada",
+    "cabe recurso de reposición",
+    "cabe recurso extraordinario de revisión",
+    "no cabe recurso, aunque puede alegarse al recurrir el acto que ponga fin al procedimiento"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 24.5.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a24"
+   }
+  },
+  {
+   "id": "l40-lote1-045",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "La potestad sancionadora de las Administraciones debe estar reconocida expresamente por…",
+   "opciones": [
+    "un reglamento",
+    "una norma con rango de ley",
+    "una ordenanza municipal",
+    "una instrucción"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 25.1, principio de legalidad.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "25",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a25"
+   }
+  },
+  {
+   "id": "l40-lote1-046",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "Los principios de la potestad sancionadora de la Ley 40/2015, ¿se aplican a la potestad disciplinaria sobre el personal?",
+   "opciones": [
+    "No",
+    "Sí, cualquiera que sea la naturaleza jurídica de la relación de empleo",
+    "Solo a los funcionarios de carrera",
+    "Solo al personal laboral"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 25.3.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "25",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a25"
+   }
+  },
+  {
+   "id": "l40-lote1-047",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "Las disposiciones sancionadoras tienen efecto retroactivo…",
+   "opciones": [
+    "nunca",
+    "en cuanto favorezcan al presunto infractor o al infractor",
+    "siempre",
+    "solo si lo dice la resolución"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 26.2, incluso respecto de las sanciones pendientes de cumplimiento.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "26",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a26"
+   }
+  },
+  {
+   "id": "l40-lote1-048",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "¿A título de qué deben ser responsables los sancionados según el artículo 28.1?",
+   "opciones": [
+    "De simple inobservancia",
+    "De responsabilidad objetiva",
+    "De dolo exclusivamente",
+    "De dolo o culpa"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 28.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "28",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a28"
+   }
+  },
+  {
+   "id": "l40-lote1-049",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "¿Pueden las sanciones administrativas implicar privación de libertad?",
+   "opciones": [
+    "Sí, si son muy graves",
+    "Sí, de forma subsidiaria si no se paga la multa",
+    "Solo en materia de seguridad ciudadana",
+    "No, en ningún caso, ni directa ni subsidiariamente"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 29.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "29",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a29"
+   }
+  },
+  {
+   "id": "l40-lote1-050",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "A efectos de graduar la sanción, ¿cuándo hay reincidencia según el artículo 29.3 d)?",
+   "opciones": [
+    "Por cualquier infracción anterior",
+    "Por dos infracciones en cinco años",
+    "Por una infracción penal previa",
+    "Por comisión en el término de un año de más de una infracción de la misma naturaleza declarada por resolución firme en vía administrativa"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 29.3 d).",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "29",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a29"
+   }
+  },
+  {
+   "id": "l40-lote1-051",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "Si de una infracción deriva necesariamente la comisión de otra, se impone…",
+   "opciones": [
+    "la suma de ambas sanciones",
+    "solo la sanción de la infracción más grave",
+    "la sanción de la primera",
+    "una sanción en grado inferior"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 29.5.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "29",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a29"
+   }
+  },
+  {
+   "id": "l40-lote1-052",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "Si la ley no fija otro plazo, las infracciones graves prescriben…",
+   "opciones": [
+    "a los dos años",
+    "a los seis meses",
+    "al año",
+    "a los tres años"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 30.1: muy graves a los tres años, graves a los dos y leves a los seis meses.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "30",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30"
+   }
+  },
+  {
+   "id": "l40-lote1-053",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "Si la ley no fija otro plazo, las sanciones impuestas por faltas leves prescriben…",
+   "opciones": [
+    "a los seis meses",
+    "al año",
+    "a los dos años",
+    "a los tres años"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 30.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "30",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30"
+   }
+  },
+  {
+   "id": "l40-lote1-054",
+   "ley": "l40",
+   "tema": "sancionadora",
+   "enunciado": "La prescripción de la infracción vuelve a correr si el expediente sancionador está paralizado más de…",
+   "opciones": [
+    "un mes",
+    "quince días",
+    "tres meses",
+    "seis meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 30.2, por causa no imputable al presunto responsable.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "30",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a30"
+   }
+  },
+  {
+   "id": "l40-lote1-055",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "Los particulares tienen derecho a ser indemnizados por las lesiones causadas por el funcionamiento…",
+   "opciones": [
+    "solo anormal de los servicios públicos",
+    "solo ilegal de la Administración",
+    "normal o anormal de los servicios públicos",
+    "doloso de los funcionarios"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 32.1, salvo fuerza mayor o daños que tengan el deber jurídico de soportar.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "32",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32"
+   }
+  },
+  {
+   "id": "l40-lote1-056",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "¿Cómo debe ser el daño alegado para que sea indemnizable?",
+   "opciones": [
+    "Efectivo, evaluable económicamente e individualizado",
+    "Superior a 3.000 euros",
+    "Moral exclusivamente",
+    "Futuro y probable"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 32.2.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "32",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32"
+   }
+  },
+  {
+   "id": "l40-lote1-057",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "La anulación de un acto administrativo en vía administrativa o judicial…",
+   "opciones": [
+    "da siempre derecho a indemnización",
+    "da derecho a indemnización si lo pide el interesado en un mes",
+    "no presupone, por sí misma, derecho a indemnización",
+    "excluye la indemnización"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 32.1, segundo párrafo.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "32",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a32"
+   }
+  },
+  {
+   "id": "l40-lote1-058",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "Cuando el daño deriva de fórmulas conjuntas de actuación entre varias Administraciones, estas responden frente al particular de forma…",
+   "opciones": [
+    "mancomunada",
+    "subsidiaria",
+    "proporcional obligatoriamente",
+    "solidaria"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 33.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "33",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a33"
+   }
+  },
+  {
+   "id": "l40-lote1-059",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "¿Son indemnizables los daños que no se hubiesen podido prever o evitar según el estado de la ciencia o de la técnica en el momento de producirse?",
+   "opciones": [
+    "No",
+    "Sí",
+    "Solo si son daños personales",
+    "Solo en el ámbito sanitario"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 34.1, sin perjuicio de prestaciones asistenciales o económicas que prevean las leyes.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "34",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34"
+   }
+  },
+  {
+   "id": "l40-lote1-060",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "La cuantía de la indemnización se actualiza con arreglo al…",
+   "opciones": [
+    "IPC",
+    "Euríbor",
+    "Índice de Garantía de la Competitividad",
+    "interés legal del dinero"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 34.3: se calcula al día en que se produjo la lesión y se actualiza con el Índice de Garantía de la Competitividad del INE.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "34",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a34"
+   }
+  },
+  {
+   "id": "l40-lote1-061",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "Por los daños causados por el personal de la Administración, los particulares reclaman…",
+   "opciones": [
+    "directamente al funcionario",
+    "al funcionario y a la Administración a la vez",
+    "ante los tribunales penales",
+    "directamente a la Administración correspondiente"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 36.1.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "36",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a36"
+   }
+  },
+  {
+   "id": "l40-lote1-062",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "Tras indemnizar, la Administración exige responsabilidad a su personal cuando haya actuado con…",
+   "opciones": [
+    "cualquier tipo de culpa",
+    "negligencia leve",
+    "error",
+    "dolo, o culpa o negligencia graves"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 36.2, de oficio y previa instrucción de procedimiento.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "36",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a36"
+   }
+  },
+  {
+   "id": "l40-lote1-063",
+   "ley": "l40",
+   "tema": "responsabilidad",
+   "enunciado": "En el procedimiento para exigir responsabilidad al personal, el trámite de audiencia dura…",
+   "opciones": [
+    "cinco días",
+    "diez días",
+    "quince días",
+    "un mes"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 36.4 c); alegaciones y pruebas tienen quince días cada una.",
+   "fuente": {
+    "norma": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+    "id": "BOE-A-2015-10566",
+    "articulo": "36",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a36"
+   }
+  },
+  {
+   "id": "trebep-lote1-001",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "¿Cuál de estos NO figura entre los fundamentos de actuación del artículo 1.3 del TREBEP?",
+   "opciones": [
+    "Libre designación como forma ordinaria de acceso",
+    "Igualdad, mérito y capacidad en el acceso",
+    "Transparencia",
+    "Jerarquía en la atribución de funciones"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 1.3: la libre designación no es un fundamento de actuación; sí lo son el servicio a los ciudadanos, la igualdad, mérito y capacidad, la transparencia o la jerarquía, entre otros.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a1"
+   }
+  },
+  {
+   "id": "trebep-lote1-002",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "¿A cuál de estas Administraciones NO se aplica directamente el TREBEP según su artículo 2.1?",
+   "opciones": [
+    "Las Cortes Generales",
+    "La Administración General del Estado",
+    "Las entidades locales",
+    "Las universidades públicas"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 2.1: AGE, comunidades autónomas y Ceuta y Melilla, entidades locales, organismos públicos vinculados y universidades públicas.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a2"
+   }
+  },
+  {
+   "id": "trebep-lote1-003",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "Para el personal de las Administraciones no incluido en su ámbito de aplicación, el TREBEP tiene carácter…",
+   "opciones": [
+    "obligatorio",
+    "supletorio",
+    "orientativo, sin valor normativo",
+    "derogatorio"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 2.5.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a2"
+   }
+  },
+  {
+   "id": "trebep-lote1-004",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "¿Cuál de estas NO es una clase de empleado público según el artículo 8?",
+   "opciones": [
+    "Funcionario interino",
+    "Personal directivo de libre contratación mercantil",
+    "Personal eventual",
+    "Personal laboral temporal"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 8.2: funcionarios de carrera, funcionarios interinos, personal laboral (fijo, por tiempo indefinido o temporal) y personal eventual.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "8",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a8"
+   }
+  },
+  {
+   "id": "trebep-lote1-005",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "Las funciones que impliquen participación en el ejercicio de potestades públicas corresponden…",
+   "opciones": [
+    "a cualquier empleado público",
+    "al personal eventual",
+    "al personal laboral fijo",
+    "exclusivamente a los funcionarios públicos"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 9.2, en los términos que establezca la ley de desarrollo de cada Administración.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "9",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a9"
+   }
+  },
+  {
+   "id": "trebep-lote1-006",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "¿Por cuánto tiempo como máximo se puede nombrar funcionario interino por exceso o acumulación de tareas?",
+   "opciones": [
+    "Seis meses dentro de un periodo de doce",
+    "Un año dentro de un periodo de dos",
+    "Nueve meses dentro de un periodo de dieciocho",
+    "Tres años"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 10.1 d).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10"
+   }
+  },
+  {
+   "id": "trebep-lote1-007",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "El nombramiento de interino para cubrir una plaza vacante puede durar como máximo…",
+   "opciones": [
+    "un año",
+    "dos años",
+    "cinco años",
+    "tres años"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 10.1 a) y 10.4, salvo que se haya publicado la convocatoria dentro de ese plazo.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10"
+   }
+  },
+  {
+   "id": "trebep-lote1-008",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "La duración de los programas de carácter temporal que justifican nombrar interinos es de hasta…",
+   "opciones": [
+    "dos años, ampliables seis meses",
+    "cuatro años",
+    "tres años, ampliables hasta doce meses más",
+    "un año, sin prórroga"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 10.1 c).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10"
+   }
+  },
+  {
+   "id": "trebep-lote1-009",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "¿Cuál de estos principios NO cita expresamente el artículo 10.2 para seleccionar funcionarios interinos?",
+   "opciones": [
+    "Celeridad",
+    "Publicidad",
+    "Antigüedad",
+    "Mérito"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 10.2: igualdad, mérito, capacidad, publicidad y celeridad.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10"
+   }
+  },
+  {
+   "id": "trebep-lote1-010",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "El fin de la interinidad por cobertura reglada del puesto da derecho a…",
+   "opciones": [
+    "ninguna compensación",
+    "una indemnización de 20 días por año",
+    "un mes de sueldo",
+    "la condición de funcionario de carrera"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 10.3: la Administración formaliza de oficio la finalización sin derecho a compensación alguna.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "10",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10"
+   }
+  },
+  {
+   "id": "trebep-lote1-011",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "El contrato del personal laboral de las Administraciones Públicas se formaliza…",
+   "opciones": [
+    "verbalmente o por escrito",
+    "mediante nombramiento publicado en el diario oficial",
+    "siempre por escrito",
+    "por resolución del órgano competente"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 11.1.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a11"
+   }
+  },
+  {
+   "id": "trebep-lote1-012",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "El personal eventual solo realiza funciones…",
+   "opciones": [
+    "de carácter permanente",
+    "de jefatura de unidad",
+    "de inspección",
+    "expresamente calificadas como de confianza o asesoramiento especial"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 12.1.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "12",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12"
+   }
+  },
+  {
+   "id": "trebep-lote1-013",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "¿Cuándo cesa en todo caso el personal eventual?",
+   "opciones": [
+    "A los cuatro años",
+    "Cuando cesa la autoridad a la que presta la función de confianza o asesoramiento",
+    "Cuando se convoca la plaza",
+    "Al cumplir 65 años"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 12.3; el nombramiento y el cese son libres.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "12",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12"
+   }
+  },
+  {
+   "id": "trebep-lote1-014",
+   "ley": "trebep",
+   "tema": "clases",
+   "enunciado": "¿Puede la condición de personal eventual valer como mérito para acceder a la función pública?",
+   "opciones": [
+    "Sí, siempre",
+    "No",
+    "Solo en la promoción interna",
+    "Solo en las entidades locales"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 12.4: no puede constituir mérito para el acceso ni para la promoción interna.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "12",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a12"
+   }
+  },
+  {
+   "id": "trebep-lote1-015",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "¿Cuál de estos es un derecho individual de los empleados públicos del artículo 14?",
+   "opciones": [
+    "Derecho de huelga",
+    "Negociación colectiva",
+    "Reunión",
+    "Desconexión digital"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 14 j bis). La huelga, la negociación colectiva y la reunión son derechos individuales ejercidos colectivamente (artículo 15).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14"
+   }
+  },
+  {
+   "id": "trebep-lote1-016",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "Según el artículo 14 g), la formación continua de los empleados públicos se hará preferentemente…",
+   "opciones": [
+    "fuera del horario laboral",
+    "en fines de semana",
+    "en horario laboral",
+    "a distancia"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 14 g).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14"
+   }
+  },
+  {
+   "id": "trebep-lote1-017",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "¿A quién corresponde la inamovilidad según el artículo 14 a)?",
+   "opciones": [
+    "A todo el personal laboral",
+    "Al personal eventual",
+    "A los funcionarios de carrera",
+    "A los funcionarios interinos"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 14 a): inamovilidad en la condición de funcionario de carrera.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a14"
+   }
+  },
+  {
+   "id": "trebep-lote1-018",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "El TREBEP obliga a adoptar medidas de flexibilización horaria a quienes tengan a su cargo hijos e hijas menores de…",
+   "opciones": [
+    "seis años",
+    "ocho años",
+    "doce años",
+    "dieciséis años"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 47.2.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "47",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a47"
+   }
+  },
+  {
+   "id": "trebep-lote1-019",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "¿Cuál de estos principios NO aparece en la lista del artículo 52 (Código de Conducta)?",
+   "opciones": [
+    "Rentabilidad",
+    "Ejemplaridad",
+    "Austeridad",
+    "Neutralidad"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 52: objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez…",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "52",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a52"
+   }
+  },
+  {
+   "id": "trebep-lote1-020",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "Los principios del Código de Conducta informan la interpretación y aplicación de…",
+   "opciones": [
+    "el régimen retributivo",
+    "el régimen disciplinario",
+    "la carrera profesional",
+    "la negociación colectiva"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 52, último párrafo.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "52",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a52"
+   }
+  },
+  {
+   "id": "trebep-lote1-021",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "¿Qué artículo del TREBEP recoge los principios éticos de los empleados públicos?",
+   "opciones": [
+    "Artículo 52",
+    "Artículo 54",
+    "Artículo 53",
+    "Artículo 55"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 53. El 52 enuncia el Código de Conducta y el 54 los principios de conducta.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "53",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a53"
+   }
+  },
+  {
+   "id": "trebep-lote1-022",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "Según los principios éticos, ante asuntos en los que tengan un interés personal, los empleados públicos…",
+   "opciones": [
+    "deben informar al ciudadano",
+    "pueden actuar si lo autoriza el superior",
+    "se abstendrán",
+    "deben pedir un informe jurídico"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 53.5.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "53",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a53"
+   }
+  },
+  {
+   "id": "trebep-lote1-023",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "Si un superior da una orden que constituye una infracción manifiesta del ordenamiento jurídico, el empleado público…",
+   "opciones": [
+    "no la obedecerá y la pondrá inmediatamente en conocimiento de los órganos de inspección",
+    "debe cumplirla y después denunciarla",
+    "puede elegir",
+    "debe pedir que se la den por escrito y cumplirla"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 54.3.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "54",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a54"
+   }
+  },
+  {
+   "id": "trebep-lote1-024",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "¿Qué regalos deben rechazar los empleados públicos según el artículo 54.6?",
+   "opciones": [
+    "Todos, sin excepción",
+    "Los de más de 50 euros",
+    "Los que vayan más allá de los usos habituales, sociales y de cortesía",
+    "Solo los de empresas contratistas"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 54.6, sin perjuicio de lo establecido en el Código Penal.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "54",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a54"
+   }
+  },
+  {
+   "id": "trebep-lote1-025",
+   "ley": "trebep",
+   "tema": "derechos",
+   "enunciado": "El empleado público garantizará la atención al ciudadano…",
+   "opciones": [
+    "siempre en castellano",
+    "en inglés si lo pide",
+    "en la lengua del expediente",
+    "en la lengua que lo solicite siempre que sea oficial en el territorio"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 54.11.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "54",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a54"
+   }
+  },
+  {
+   "id": "trebep-lote1-026",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "¿Cuál de estos NO es un principio del artículo 55.2 para los procesos selectivos?",
+   "opciones": [
+    "Publicidad de las convocatorias y de sus bases",
+    "Independencia y discrecionalidad técnica de los órganos de selección",
+    "Agilidad, sin perjuicio de la objetividad",
+    "Preferencia de los aspirantes con experiencia en la Administración convocante"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 55.2.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "55",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a55"
+   }
+  },
+  {
+   "id": "trebep-lote1-027",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "¿Qué edad mínima hay que tener para participar en los procesos selectivos?",
+   "opciones": [
+    "Dieciocho años",
+    "Veintiún años",
+    "No hay edad mínima",
+    "Dieciséis años"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 56.1 c): tener cumplidos dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "56",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a56"
+   }
+  },
+  {
+   "id": "trebep-lote1-028",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "Una edad máxima de acceso distinta de la de jubilación forzosa solo puede establecerse…",
+   "opciones": [
+    "por la convocatoria",
+    "por reglamento",
+    "por ley",
+    "por acuerdo de la mesa de negociación"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 56.1 c).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "56",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a56"
+   }
+  },
+  {
+   "id": "trebep-lote1-029",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "¿Cuál es el último requisito para adquirir la condición de funcionario de carrera?",
+   "opciones": [
+    "Superación del proceso selectivo",
+    "Nombramiento",
+    "Acto de acatamiento de la Constitución",
+    "Toma de posesión dentro del plazo establecido"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 62.1: superación del proceso selectivo, nombramiento publicado, acatamiento y toma de posesión, por este orden.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "62",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62"
+   }
+  },
+  {
+   "id": "trebep-lote1-030",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "El nombramiento como funcionario de carrera se publica…",
+   "opciones": [
+    "en el tablón de anuncios",
+    "en el Diario Oficial correspondiente",
+    "solo en la sede electrónica",
+    "no se publica"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 62.1 b).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "62",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a62"
+   }
+  },
+  {
+   "id": "trebep-lote1-031",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "¿Cuál de estas NO es causa de pérdida de la condición de funcionario de carrera?",
+   "opciones": [
+    "La renuncia",
+    "La pérdida de la nacionalidad",
+    "La excedencia voluntaria por interés particular",
+    "La jubilación total"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 63: renuncia, pérdida de la nacionalidad, jubilación total, sanción firme de separación del servicio e inhabilitación firme.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "63",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a63"
+   }
+  },
+  {
+   "id": "trebep-lote1-032",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "¿Qué titulación se exige para acceder al subgrupo C2?",
+   "opciones": [
+    "Título de Graduado en Educación Secundaria Obligatoria",
+    "Título de Bachiller o Técnico",
+    "Título de Técnico Superior",
+    "Certificado de escolaridad"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 76.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "76",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a76"
+   }
+  },
+  {
+   "id": "trebep-lote1-033",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "Para el Grupo B se exige el título de…",
+   "opciones": [
+    "Grado",
+    "Bachiller",
+    "Graduado en ESO",
+    "Técnico Superior"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 76.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "76",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a76"
+   }
+  },
+  {
+   "id": "trebep-lote1-034",
+   "ley": "trebep",
+   "tema": "acceso",
+   "enunciado": "El Grupo A se divide en…",
+   "opciones": [
+    "A1 y A2",
+    "A, B y C",
+    "A1, A2 y A3",
+    "no se divide"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 76: para su acceso se exige el título universitario de Grado.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "76",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a76"
+   }
+  },
+  {
+   "id": "trebep-lote1-035",
+   "ley": "trebep",
+   "tema": "situaciones",
+   "enunciado": "¿Cuál de estas NO es una situación administrativa del artículo 85.1?",
+   "opciones": [
+    "Servicios especiales",
+    "Suspensión de funciones",
+    "Comisión de servicios",
+    "Excedencia"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 85.1: servicio activo, servicios especiales, servicio en otras Administraciones, excedencia y suspensión de funciones.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "85",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a85"
+   }
+  },
+  {
+   "id": "trebep-lote1-036",
+   "ley": "trebep",
+   "tema": "situaciones",
+   "enunciado": "¿Cuántos años de servicios efectivos previos exige el TREBEP para la excedencia voluntaria por interés particular?",
+   "opciones": [
+    "Dos años",
+    "Tres años",
+    "Diez años",
+    "Cinco años"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 89.2, aunque las leyes de desarrollo pueden fijar una duración menor.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "89",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+   }
+  },
+  {
+   "id": "trebep-lote1-037",
+   "ley": "trebep",
+   "tema": "situaciones",
+   "enunciado": "¿Se puede conceder la excedencia voluntaria por interés particular a quien se le instruye un expediente disciplinario?",
+   "opciones": [
+    "Sí",
+    "No",
+    "Solo si la falta es leve",
+    "Solo con informe favorable"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 89.2.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "89",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+   }
+  },
+  {
+   "id": "trebep-lote1-038",
+   "ley": "trebep",
+   "tema": "situaciones",
+   "enunciado": "¿Cuál es la duración máxima de la excedencia por cuidado de cada hijo?",
+   "opciones": [
+    "Un año",
+    "Dos años",
+    "Tres años",
+    "Hasta que el hijo cumpla 12 años"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 89.4.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "89",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+   }
+  },
+  {
+   "id": "trebep-lote1-039",
+   "ley": "trebep",
+   "tema": "situaciones",
+   "enunciado": "En la excedencia por cuidado de familiares, el puesto de trabajo se reserva al menos durante…",
+   "opciones": [
+    "seis meses",
+    "un año",
+    "dos años",
+    "tres años"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 89.4; después, la reserva es a un puesto en la misma localidad y de igual retribución.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "89",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+   }
+  },
+  {
+   "id": "trebep-lote1-040",
+   "ley": "trebep",
+   "tema": "situaciones",
+   "enunciado": "El tiempo en excedencia por cuidado de familiares…",
+   "opciones": [
+    "computa a efectos de trienios, carrera y derechos de Seguridad Social",
+    "no computa a ningún efecto",
+    "solo computa para trienios",
+    "computa solo el primer año"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 89.4.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "89",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+   }
+  },
+  {
+   "id": "trebep-lote1-041",
+   "ley": "trebep",
+   "tema": "situaciones",
+   "enunciado": "En la excedencia por violencia de género o sexual, la funcionaria cobra las retribuciones íntegras durante…",
+   "opciones": [
+    "el primer mes",
+    "los dos primeros meses",
+    "los seis primeros meses",
+    "toda la excedencia"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 89.5. La reserva del puesto es de seis meses, prorrogable por periodos de tres hasta dieciocho.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "89",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+   }
+  },
+  {
+   "id": "trebep-lote1-042",
+   "ley": "trebep",
+   "tema": "situaciones",
+   "enunciado": "La reserva de puesto en la excedencia por violencia de género o sexual puede prorrogarse hasta un máximo de…",
+   "opciones": [
+    "doce meses",
+    "veinticuatro meses",
+    "dieciocho meses",
+    "tres años"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 89.5.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "89",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a89"
+   }
+  },
+  {
+   "id": "trebep-lote1-043",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "El empleado público que induce a otro a cometer una falta disciplinaria…",
+   "opciones": [
+    "no responde",
+    "responde con una falta leve",
+    "incurre en la misma responsabilidad",
+    "solo responde si la falta es muy grave"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 93.2.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "93",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a93"
+   }
+  },
+  {
+   "id": "trebep-lote1-044",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "¿En cuántas clases se dividen las faltas disciplinarias?",
+   "opciones": [
+    "Dos: graves y leves",
+    "Tres: muy graves, graves y leves",
+    "Cuatro",
+    "Cinco"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 95.1.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "95",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a95"
+   }
+  },
+  {
+   "id": "trebep-lote1-045",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "¿Cuál de estas es una falta muy grave del artículo 95.2?",
+   "opciones": [
+    "La falta de puntualidad",
+    "El acoso laboral",
+    "El descuido en la conservación de los locales",
+    "La incorrección con el público"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 95.2 o).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "95",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a95"
+   }
+  },
+  {
+   "id": "trebep-lote1-046",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "Las faltas graves las establece…",
+   "opciones": [
+    "el propio TREBEP con una lista cerrada",
+    "la ley de las Cortes Generales o de la asamblea autonómica, o los convenios colectivos para el personal laboral",
+    "el superior jerárquico",
+    "un reglamento del Gobierno"
+   ],
+   "correcta": 1,
+   "explicacion": "Artículo 95.3.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "95",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a95"
+   }
+  },
+  {
+   "id": "trebep-lote1-047",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "¿Qué duración máxima tiene la sanción de suspensión firme de funciones?",
+   "opciones": [
+    "Seis años",
+    "Un año",
+    "Tres años",
+    "Diez años"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 96.1 c).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "96",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96"
+   }
+  },
+  {
+   "id": "trebep-lote1-048",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "La separación del servicio solo puede sancionar…",
+   "opciones": [
+    "faltas graves y muy graves",
+    "cualquier falta reiterada",
+    "faltas de puntualidad reiteradas",
+    "faltas muy graves"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 96.1 a). En los interinos comporta la revocación del nombramiento.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "96",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96"
+   }
+  },
+  {
+   "id": "trebep-lote1-049",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "¿Qué sanción consiste en la penalización a efectos de carrera, promoción o movilidad voluntaria?",
+   "opciones": [
+    "Apercibimiento",
+    "Traslado forzoso",
+    "Demérito",
+    "Suspensión"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 96.1 e).",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "96",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a96"
+   }
+  },
+  {
+   "id": "trebep-lote1-050",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "¿En qué plazo prescriben las faltas muy graves?",
+   "opciones": [
+    "Seis meses",
+    "Un año",
+    "Tres años",
+    "Dos años"
+   ],
+   "correcta": 2,
+   "explicacion": "Artículo 97.1: muy graves a los tres años, graves a los dos y leves a los seis meses.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "97",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a97"
+   }
+  },
+  {
+   "id": "trebep-lote1-051",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "Las sanciones impuestas por faltas leves prescriben…",
+   "opciones": [
+    "al año",
+    "a los seis meses",
+    "a los dos años",
+    "a los tres años"
+   ],
+   "correcta": 0,
+   "explicacion": "Artículo 97.1.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "97",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a97"
+   }
+  },
+  {
+   "id": "trebep-lote1-052",
+   "ley": "trebep",
+   "tema": "disciplina",
+   "enunciado": "El plazo de prescripción de las faltas continuadas empieza a contar…",
+   "opciones": [
+    "desde que se cometieron por primera vez",
+    "desde que la Administración las conoce",
+    "desde la incoación del expediente",
+    "desde el cese de su comisión"
+   ],
+   "correcta": 3,
+   "explicacion": "Artículo 97.2.",
+   "fuente": {
+    "norma": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+    "id": "BOE-A-2015-11719",
+    "articulo": "97",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a97"
    }
   },
   {
