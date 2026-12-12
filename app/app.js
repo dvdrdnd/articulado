@@ -4,6 +4,8 @@ const OPOSICION = params.get('o') || 'auxiliar-administrativo-estado';
 const CLAVE = 'articulado-v1';
 const VACIO = '{"tarjetas":{},"examen":null,"nuevasHoy":{"dia":"","n":0},"historial":[]}';
 let estado; try { estado = JSON.parse(localStorage.getItem(CLAVE) || VACIO); } catch (e) { estado = JSON.parse(VACIO); }
+const normalizar = () => { estado.favoritas = estado.favoritas || {}; estado.tarjetas = estado.tarjetas || {}; estado.historial = estado.historial || []; };
+normalizar();
 const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(estado)); } catch (e) {} if (window.Cuentas) Cuentas.guardado(); };
 const $ = s => document.querySelector(s);
 const vista = $('#vista');
@@ -15,6 +17,15 @@ const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const barajar = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
 const coma = (x, d=1) => x.toLocaleString('es-ES', {minimumFractionDigits:d, maximumFractionDigits:d});
 const tema = p => `${p.ley}:${p.tema}`;
+// Resultado de la última vez que se contestó (va dentro de la tarjeta para que la fusión entre dispositivos lo respete).
+const anotar = (p, res) => { if (estado.tarjetas[p.id]) estado.tarjetas[p.id].res = res; };
+const esFav = p => !!estado.favoritas[p.id];
+const CORREO = 'hola@rampahq.com';
+const herramientas = p => `<div class="herr"><button class="enlace" data-fav="${p.id}" aria-pressed="${esFav(p)}">${esFav(p)?'★ En favoritas':'☆ Guardar en favoritas'}</button>
+  <a class="enlace" href="mailto:${CORREO}?subject=${encodeURIComponent('Articulado: revisar la pregunta '+p.id)}&body=${encodeURIComponent('Pregunta: '+p.enunciado+'\n\nQué está mal o qué duda tienes:\n')}">Avisar de un error o duda</a></div>`;
+const enlazarHerr = () => document.querySelectorAll('[data-fav]').forEach(b => b.onclick = () => {
+  const id = b.dataset.fav; if (estado.favoritas[id]) delete estado.favoritas[id]; else estado.favoritas[id] = Date.now(); guardar();
+  const on = !!estado.favoritas[id]; b.setAttribute('aria-pressed', on); b.textContent = on ? '★ En favoritas' : '☆ Guardar en favoritas'; });
 const baseLegal = p => p.fuente.articulo ? `<p class="fuente">Base legal: <a href="${p.fuente.url}" target="_blank" rel="noopener">artículo ${esc(p.fuente.articulo)} de la ${esc(p.fuente.norma)}</a></p>` : '<p class="fuente">Respuesta calculada y comprobada por código.</p>';
 
 // Probabilidad de acertar el día del examen (o mañana si no hay fecha). Mezcla la curva de olvido de FSRS con tu historial
@@ -70,6 +81,8 @@ function inicio() {
   <button class="principal" id="repasar">${pend+nuevas ? `Repasar ${Math.min(TAM_SESION, pend+nuevas)} preguntas` : 'Hoy no te toca nada más'}</button>
   <p class="sub">${pend} pendientes de repaso · ${nuevas} nuevas disponibles hoy</p>
   <button class="secundario" id="simulacro">Hacer un simulacro: ${E.preguntas} preguntas, ${E.minutos} minutos, con penalización</button>
+  ${bloqueTest()}
+  ${bloqueSimulacros()}
   <section class="bloque">
     <h2>Fecha de tu examen</h2>
     <label for="fecha">Si la sabes, repartimos los repasos para que llegues con todo fresco.</label>
@@ -79,11 +92,43 @@ function inicio() {
   <section class="bloque"><h2>Lo que dominas por tema</h2><ul class="temas">${porTema}</ul></section>${bloqueInstalar()}${window.Cuentas ? Cuentas.html() : ''}`;
   if (window.Cuentas) Cuentas.enlazar();
   $('#repasar').onclick = () => pend+nuevas && empezarRepaso();
-  $('#simulacro').onclick = empezarSimulacro;
+  $('#simulacro').onclick = () => empezarSimulacro();
+  enlazarTest();
   const bi = $('#instalar'); if (bi) bi.onclick = async () => { if (!avisoInstalar) return; avisoInstalar.prompt(); await avisoInstalar.userChoice; avisoInstalar = null; bi.hidden = true; };
   $('#fecha').onchange = e => { estado.examen = e.target.value || null; guardar(); inicio(); };
 }
 
+// Configurador de test, como en las plataformas de pago: de dónde salen las preguntas, de qué tema, cuántas y si hay reloj.
+const ORIGENES = [['todas','Todas'],['nuevas','Las que no has visto'],['falladas','Las que fallaste la última vez'],['blanco','Las que dejaste en blanco'],['favoritas','Tus favoritas']];
+function filtrarOrigen(o) {
+  const T = estado.tarjetas;
+  return banco.preguntas.filter(p => o === 'todas' ? true : o === 'nuevas' ? !T[p.id] : o === 'falladas' ? T[p.id]?.res === 'mal' : o === 'blanco' ? T[p.id]?.res === 'blanco' : esFav(p));
+}
+function bloqueTest() {
+  const cuenta = Object.fromEntries(ORIGENES.map(([k]) => [k, filtrarOrigen(k).length]));
+  return `<section class="bloque" id="test"><h2>Haz tu test</h2>
+  <div class="form">
+    <label for="t-origen">Preguntas</label><select id="t-origen">${ORIGENES.map(([k,n]) => `<option value="${k}" ${cuenta[k]?'':'disabled'}>${n} (${cuenta[k]})</option>`).join('')}</select>
+    <label for="t-tema">Tema</label><select id="t-tema"><option value="">Todos los temas</option>${Object.entries(banco.temas).map(([k,n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select>
+    <label for="t-n">Número de preguntas</label><select id="t-n">${[10,20,30,50,100].map(n => `<option ${n===20?'selected':''}>${n}</option>`).join('')}</select>
+    <label class="check"><input type="checkbox" id="t-reloj" checked> Con tiempo: un minuto por pregunta</label>
+  </div>
+  <button class="secundario" id="t-ir">Empezar el test</button><p class="sub" id="t-aviso" aria-live="polite"></p></section>`;
+}
+function enlazarTest() {
+  $('#t-ir').onclick = () => {
+    const t = $('#t-tema').value, qs = filtrarOrigen($('#t-origen').value).filter(p => !t || tema(p) === t);
+    if (!qs.length) { $('#t-aviso').textContent = 'No hay preguntas con esa combinación. Prueba con otro tema u origen.'; return; }
+    const n = Math.min(+$('#t-n').value, qs.length);
+    empezarSimulacro({ cola: barajar(qs).slice(0, n), minutos: $('#t-reloj').checked ? n : 0, titulo: 'Test personalizado' });
+  };
+}
+function bloqueSimulacros() {
+  const h = estado.historial.filter(e => e[1] === 'simulacro').slice(-8);
+  if (!h.length) return '';
+  const media = h.reduce((a,e)=>a+e[2],0)/h.length;
+  return `<section class="bloque"><h2>Tus últimos simulacros</h2><ul class="temas">${h.map(e => `<li><span>${new Date(e[0]).toLocaleDateString('es-ES',{day:'numeric',month:'short'})}</span><span class="barra" role="img" aria-label="nota ${coma(e[2],2)}"><i style="width:${e[2]*10}%"></i></span><span class="num">${coma(e[2],2)}</span></li>`).join('')}</ul><p class="nota">Media: ${coma(media,2)} sobre 10.</p></section>`;
+}
 function empezarRepaso() {
   const pend = pendientes().slice(0, TAM_SESION);
   const nuevas = barajar(banco.preguntas.filter(p=>!estado.tarjetas[p.id])).slice(0, Math.min(nuevasDisponibles(), TAM_SESION - pend.length));
@@ -91,10 +136,11 @@ function empezarRepaso() {
   mostrar();
 }
 // Simulacro como el ejercicio real: hoja de respuestas navegable, se puede dejar en blanco o cambiar hasta entregar.
-function empezarSimulacro() {
-  const E = opo.examen, n = Math.min(E.preguntas, banco.preguntas.length);
-  sesion = { modo:'examen', cola: barajar(banco.preguntas).slice(0, n), i:0, marcadas: Array(n).fill(null), corregido:false, fin: Date.now()+E.minutos*60000 };
-  sesion.reloj = setInterval(() => { if (!sesion || sesion.corregido) return; const r = sesion.fin - Date.now(); if (r <= 0) return corregir(); const el = $('#reloj'); if (el) el.textContent = `${Math.ceil(r/60000)}`; }, 1000);
+function empezarSimulacro(o = {}) {
+  const E = opo.examen, cola = o.cola || barajar(banco.preguntas).slice(0, Math.min(E.preguntas, banco.preguntas.length)), n = cola.length;
+  const min = o.minutos != null ? o.minutos : E.minutos;
+  sesion = { modo:'examen', cola, i:0, marcadas: Array(n).fill(null), corregido:false, titulo: o.titulo || 'Simulacro', fin: min ? Date.now()+min*60000 : null, oficial: !o.cola };
+  if (sesion.fin) sesion.reloj = setInterval(() => { if (!sesion || sesion.corregido) return; const r = sesion.fin - Date.now(); if (r <= 0) return corregir(); const el = $('#reloj'); if (el) el.textContent = `${Math.ceil(r/60000)}`; }, 1000);
   pantallaExamen();
 }
 function pantallaExamen() {
@@ -102,13 +148,13 @@ function pantallaExamen() {
   const estadoNum = k => fin ? (s.marcadas[k] == null ? 'n-blanco' : s.marcadas[k] === s.cola[k].correcta ? 'n-ok' : 'n-mal') : (s.marcadas[k] != null ? 'n-si' : '');
   document.body.classList.add('modo-examen');
   vista.innerHTML = `
-  <div class="ex-cab"><span>Simulacro · ${esc(opo.nombre)}</span>${fin ? `<span class="${s.apto?'txt-ok':'txt-mal'}">Nota ${coma(s.nota,2)} · ${s.aciertos} aciertos, ${s.fallos} fallos, ${s.blancos} en blanco</span>` : `<span>Quedan <b id="reloj">${Math.ceil((s.fin-Date.now())/60000)}</b> min · ${s.marcadas.filter(x=>x!=null).length} de ${s.cola.length} contestadas <button class="volver" id="abandonar">Salir</button></span>`}</div>
+  <div class="ex-cab"><span>${esc(s.titulo)} · ${esc(opo.nombre)}</span>${fin ? `<span class="${s.apto?'txt-ok':'txt-mal'}">Nota ${coma(s.nota,2)} · ${s.aciertos} aciertos, ${s.fallos} fallos, ${s.blancos} en blanco</span>` : `<span>${s.fin ? `Quedan <b id="reloj">${Math.ceil((s.fin-Date.now())/60000)}</b> min · ` : ''}${s.marcadas.filter(x=>x!=null).length} de ${s.cola.length} contestadas <button class="volver" id="abandonar">Salir</button></span>`}</div>
   <div class="ex-cuerpo"><div class="ex-preg">
     <h2 class="ex-enun"><span class="ex-n">${s.i+1}.</span> ${esc(p.enunciado)}</h2>
     <div class="ex-ops" role="radiogroup">${p.opciones.map((o,k)=>{
       const cls = fin ? (k===p.correcta?'ok':(k===m?'mal':'')) : (k===m?'sel':'');
       return `<button class="ex-op ${cls}" role="radio" aria-checked="${k===m}" data-k="${k}" ${fin?'disabled':''}><span class="ex-letra">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;}).join('')}</div>
-    ${!fin ? '<p class="nota">Pulsa otra vez tu respuesta para dejarla en blanco. En blanco no resta.</p>' : `<div class="ex-expl"><p>${m==null?'<b>En blanco.</b> ':''}${esc(p.explicacion)}</p>${baseLegal(p)}</div>`}
+    ${!fin ? '<p class="nota">Pulsa otra vez tu respuesta para dejarla en blanco. En blanco no resta.</p>' : `<div class="ex-expl"><p>${m==null?'<b>En blanco.</b> ':''}${esc(p.explicacion)}</p>${baseLegal(p)}${herramientas(p)}</div>`}
     <div class="ex-nav"><button class="secundario" id="ant" aria-label="Anterior" ${s.i===0?'disabled':''}>←</button><button class="secundario" id="sig">Siguiente →</button>${fin ? '<button class="principal" id="salir">Volver al inicio</button>' : '<button class="principal" id="finalizar">Entregar</button>'}</div>
   </div></div>
   <nav class="ex-rejilla" aria-label="Preguntas">${s.cola.map((_,k)=>`<button class="ex-num ${estadoNum(k)} ${k===s.i?'actual':''}" data-i="${k}">${String(k+1).padStart(2,'0')}</button>`).join('')}</nav>
@@ -117,7 +163,7 @@ function pantallaExamen() {
   document.querySelectorAll('.ex-num').forEach(b => b.onclick = () => { s.i = +b.dataset.i; pantallaExamen(); });
   $('#ant').onclick = () => { if (s.i>0) { s.i--; pantallaExamen(); } };
   $('#sig').onclick = () => { s.i = (s.i+1) % s.cola.length; pantallaExamen(); };
-  if (fin) $('#salir').onclick = inicio;
+  if (fin) { $('#salir').onclick = inicio; enlazarHerr(); }
   else { $('#abandonar').onclick = () => { clearInterval(s.reloj); inicio(); }; $('#finalizar').onclick = corregir; }
 }
 function corregir() {
@@ -126,8 +172,10 @@ function corregir() {
   s.blancos = s.marcadas.filter(x => x == null).length; s.fallos = s.cola.length - s.aciertos - s.blancos;
   s.nota = Math.max(0, s.aciertos - s.fallos*E.penalizacion)/s.cola.length*10; s.apto = s.nota >= E.aprobado;
   // Lo contestado alimenta la memoria: fallo = 1, acierto = 3. Lo que dejaste en blanco cuenta como no sabido.
-  s.cola.forEach((p,k) => { const bien = s.marcadas[k] === p.correcta; estado.tarjetas[p.id] = FSRS.repasar(estado.tarjetas[p.id], bien?3:1, Date.now(), 0.9, diasHastaExamen()); });
-  estado.historial.push([Date.now(), 'simulacro', +s.nota.toFixed(2)]); guardar();
+  s.cola.forEach((p,k) => { const bien = s.marcadas[k] === p.correcta; estado.tarjetas[p.id] = FSRS.repasar(estado.tarjetas[p.id], bien?3:1, Date.now(), 0.9, diasHastaExamen());
+    anotar(p, s.marcadas[k] == null ? 'blanco' : bien ? 'ok' : 'mal'); });
+  // Solo los simulacros con el formato oficial cuentan en la evolución de la nota.
+  estado.historial.push([Date.now(), s.oficial ? 'simulacro' : 'test', +s.nota.toFixed(2)]); guardar();
   s.i = Math.max(0, s.cola.findIndex((p,k) => s.marcadas[k] !== p.correcta)); pantallaExamen();
 }
 function mostrar() {
@@ -145,15 +193,15 @@ function responder(p, o, boton) {
   const bien = o === p.correcta, seg = (Date.now()-sesion.t0)/1000;
   const nota = !bien ? 1 : seg < 6 ? 4 : seg < 15 ? 3 : 2;
   if (!estado.tarjetas[p.id]) estado.nuevasHoy.n++;
-  estado.tarjetas[p.id] = FSRS.repasar(estado.tarjetas[p.id], nota, Date.now(), 0.9, diasHastaExamen());
+  estado.tarjetas[p.id] = FSRS.repasar(estado.tarjetas[p.id], nota, Date.now(), 0.9, diasHastaExamen()); anotar(p, bien ? 'ok' : 'mal');
   estado.historial.push([Date.now(), p.id, bien?1:0]); guardar();
   if (bien) sesion.aciertos++; else sesion.cola.push(p);
   document.querySelectorAll('.opcion').forEach(b => { b.disabled = true; if (+b.dataset.o === p.correcta) b.classList.add('ok'); });
   if (!bien) boton.classList.add('mal');
   $('#resultado').innerHTML = `<p class="${bien?'txt-ok':'txt-mal'}">${bien?'Correcto':'Incorrecto'}</p><p>${esc(p.explicacion)}</p>
-    ${baseLegal(p)}
+    ${baseLegal(p)}${herramientas(p)}
     <button class="principal" id="sig">Siguiente</button>`;
-  $('#sig').focus(); $('#sig').onclick = () => { sesion.i++; mostrar(); };
+  enlazarHerr(); $('#sig').focus(); $('#sig').onclick = () => { sesion.i++; mostrar(); };
 }
 function finRepaso() {
   vista.innerHTML = `<section class="listo"><p class="etq">Sesión terminada</p><p class="cifra">${sesion.aciertos} aciertos</p>
@@ -169,7 +217,7 @@ function bloqueInstalar() {
 }
 // Cuenta opcional (Google o Microsoft) para llevar el progreso entre dispositivos. Sin ella todo funciona igual.
 if (window.Cuentas) Cuentas.configurar({ app: 'articulado', claves: [CLAVE], fusionar: {[CLAVE]: Cuentas.fusionarRepaso},
-  alCambiar: () => { try { estado = JSON.parse(localStorage.getItem(CLAVE) || VACIO); } catch (e) {} if (banco && !sesion) inicio(); } });
+  alCambiar: () => { try { estado = JSON.parse(localStorage.getItem(CLAVE) || VACIO); } catch (e) {} normalizar(); if (banco && !sesion) inicio(); } });
 fetch('banco.json').then(r=>r.json()).then(b => {
   opo = b.oposiciones[OPOSICION] || Object.values(b.oposiciones)[0];
   b.preguntas = b.preguntas.filter(p => opo.leyes.includes(p.ley));
