@@ -49,9 +49,11 @@
     ins.setAttribute('data-ad-format', 'auto');
     ins.setAttribute('data-full-width-responsive', 'true');
     h.querySelector('.anuncio-red').appendChild(ins);
-    new MutationObserver(function () {
-      h.classList.toggle('lleno', ins.getAttribute('data-ad-status') === 'filled');
-    }).observe(ins, {attributes: true, attributeFilter: ['data-ad-status']});
+    // Solo se considera lleno si Google dice «filled» Y el anuncio ocupa sitio de verdad
+    // (con bloqueadores o antes de la aprobación llega «filled» con un marco vacío de 0 px).
+    function revisar() { h.classList.toggle('lleno', ins.getAttribute('data-ad-status') === 'filled' && ins.offsetHeight >= 50); }
+    new MutationObserver(revisar).observe(ins, {attributes: true, attributeFilter: ['data-ad-status', 'style']});
+    if ('ResizeObserver' in window) new ResizeObserver(revisar).observe(ins);
     try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
   }
   var io = new IntersectionObserver(function (ents) {
