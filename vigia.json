@@ -1,5 +1,5 @@
 {
- "comprobado": "2026-12-11",
+ "comprobado": "2026-12-14",
  "leyes": {
   "ce": {
    "nombre": "Constitución Española",
@@ -12,6 +12,18 @@
    "leido": "2026-12-08",
    "ultima_modificacion": "2024-11-06",
    "bloques": 195
+  },
+  "l40": {
+   "nombre": "Ley 40/2015, de Régimen Jurídico del Sector Público",
+   "leido": "2026-12-12",
+   "ultima_modificacion": "2024-08-02",
+   "bloques": 267
+  },
+  "trebep": {
+   "nombre": "Estatuto Básico del Empleado Público (texto refundido de 2015)",
+   "leido": "2026-12-12",
+   "ultima_modificacion": "2026-11-25",
+   "bloques": 161
   }
  },
  "cambios": []
