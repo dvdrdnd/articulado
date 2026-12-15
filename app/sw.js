@@ -1,6 +1,6 @@
 // Articulado funciona sin conexión: guarda la app al instalarla y actualiza el banco de preguntas cuando hay red.
-const VERSION = 'articulado-v3';
-const BASE = ['./', 'index.html', 'app.js', 'fsrs.js', 'estilo.css', 'banco.json', 'manifest.webmanifest',
+const VERSION = 'articulado-v4';
+const BASE = ['./', 'index.html', 'premium.js', 'app.js', 'fsrs.js', 'estilo.css', 'banco.json', 'manifest.webmanifest',
   'fuentes/public-sans-latin-400-normal.woff2', 'fuentes/public-sans-latin-700-normal.woff2', 'fuentes/public-sans-latin-800-normal.woff2',
   'iconos/icono-192.png', 'iconos/icono-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(BASE)).then(() => self.skipWaiting())));

@@ -61,7 +61,7 @@ function pendientes() {
 }
 function nuevasDisponibles() {
   if (estado.nuevasHoy.dia !== hoy()) estado.nuevasHoy = {dia: hoy(), n: 0};
-  return Math.max(0, NUEVAS_DIA - estado.nuevasHoy.n);
+  return Math.max(0, Premium.nuevasDia() - estado.nuevasHoy.n);
 }
 
 function inicio() {
@@ -81,6 +81,7 @@ function inicio() {
   <button class="principal" id="repasar">${pend+nuevas ? `Repasar ${Math.min(TAM_SESION, pend+nuevas)} preguntas` : 'Hoy no te toca nada más'}</button>
   <p class="sub">${pend} pendientes de repaso · ${nuevas} nuevas disponibles hoy</p>
   <button class="secundario" id="simulacro">Hacer un simulacro: ${E.preguntas} preguntas, ${E.minutos} minutos, con penalización</button>
+  ${Premium.puedeSimulacro() ? '' : `<p class="sub">${Premium.aviso('Hoy ya has hecho tu simulacro gratis. Hacer más')}</p>`}
   ${bloqueTest()}
   ${bloqueSimulacros()}
   <section class="bloque">
@@ -89,10 +90,11 @@ function inicio() {
     <input type="date" id="fecha" value="${estado.examen||''}" min="${hoy()}">
     ${dias!=null ? `<p class="nota">${dias>0 ? `Faltan ${dias} días.` : 'Tu examen es hoy o ya pasó.'}</p>` : ''}
   </section>
-  <section class="bloque"><h2>Lo que dominas por tema</h2><ul class="temas">${porTema}</ul></section>${bloqueInstalar()}${window.Cuentas ? Cuentas.html() : ''}`;
+  <section class="bloque"><h2>Lo que dominas por tema</h2><ul class="temas">${porTema}</ul></section>${Premium.bloque()}${bloqueInstalar()}${window.Cuentas ? Cuentas.html() : ''}`;
   if (window.Cuentas) Cuentas.enlazar();
+  Premium.enlazar();
   $('#repasar').onclick = () => pend+nuevas && empezarRepaso();
-  $('#simulacro').onclick = () => empezarSimulacro();
+  $('#simulacro').onclick = () => { if (!Premium.puedeSimulacro()) { location.hash = 'premium'; $('#premium')?.scrollIntoView(); return; } Premium.contarSimulacro(); empezarSimulacro(); };
   enlazarTest();
   const bi = $('#instalar'); if (bi) bi.onclick = async () => { if (!avisoInstalar) return; avisoInstalar.prompt(); await avisoInstalar.userChoice; avisoInstalar = null; bi.hidden = true; };
   $('#fecha').onchange = e => { estado.examen = e.target.value || null; guardar(); inicio(); };
@@ -108,16 +110,18 @@ function bloqueTest() {
   const cuenta = Object.fromEntries(ORIGENES.map(([k]) => [k, filtrarOrigen(k).length]));
   return `<section class="bloque" id="test"><h2>Haz tu test</h2>
   <div class="form">
-    <label for="t-origen">Preguntas</label><select id="t-origen">${ORIGENES.map(([k,n]) => `<option value="${k}" ${cuenta[k]?'':'disabled'}>${n} (${cuenta[k]})</option>`).join('')}</select>
+    <label for="t-origen">Preguntas</label><select id="t-origen">${ORIGENES.map(([k,n]) => `<option value="${k}" ${cuenta[k]?'':'disabled'}>${n} (${cuenta[k]})${Premium.origenLibre(k)?'':' · Premium'}</option>`).join('')}</select>
     <label for="t-tema">Tema</label><select id="t-tema"><option value="">Todos los temas</option>${Object.entries(banco.temas).map(([k,n]) => `<option value="${k}">${esc(n)}</option>`).join('')}</select>
-    <label for="t-n">Número de preguntas</label><select id="t-n">${[10,20,30,50,100].map(n => `<option ${n===20?'selected':''}>${n}</option>`).join('')}</select>
+    <label for="t-n">Número de preguntas</label><select id="t-n">${[10,20,30,50,100].map(n => `<option value="${n}" ${n===20?'selected':''}>${n}${n>Premium.maxTest()?' · Premium':''}</option>`).join('')}</select>
     <label class="check"><input type="checkbox" id="t-reloj" checked> Con tiempo: un minuto por pregunta</label>
   </div>
   <button class="secundario" id="t-ir">Empezar el test</button><p class="sub" id="t-aviso" aria-live="polite"></p></section>`;
 }
 function enlazarTest() {
   $('#t-ir').onclick = () => {
-    const t = $('#t-tema').value, qs = filtrarOrigen($('#t-origen').value).filter(p => !t || tema(p) === t);
+    const o = $('#t-origen').value;
+    if (!Premium.origenLibre(o) || +$('#t-n').value > Premium.maxTest()) { $('#t-aviso').innerHTML = Premium.aviso('Ese test'); return; }
+    const t = $('#t-tema').value, qs = filtrarOrigen(o).filter(p => !t || tema(p) === t);
     if (!qs.length) { $('#t-aviso').textContent = 'No hay preguntas con esa combinación. Prueba con otro tema u origen.'; return; }
     const n = Math.min(+$('#t-n').value, qs.length);
     empezarSimulacro({ cola: barajar(qs).slice(0, n), minutos: $('#t-reloj').checked ? n : 0, titulo: 'Test personalizado' });
@@ -217,7 +221,7 @@ function bloqueInstalar() {
 }
 // Cuenta opcional (Google o Microsoft) para llevar el progreso entre dispositivos. Sin ella todo funciona igual.
 if (window.Cuentas) Cuentas.configurar({ app: 'articulado', claves: [CLAVE], fusionar: {[CLAVE]: Cuentas.fusionarRepaso},
-  alCambiar: () => { try { estado = JSON.parse(localStorage.getItem(CLAVE) || VACIO); } catch (e) {} normalizar(); if (banco && !sesion) inicio(); } });
+  alCambiar: () => { try { estado = JSON.parse(localStorage.getItem(CLAVE) || VACIO); } catch (e) {} normalizar(); Premium.comprobar(true).finally(() => { if (banco && !sesion) inicio(); }); } });
 fetch('banco.json').then(r=>r.json()).then(b => {
   opo = b.oposiciones[OPOSICION] || Object.values(b.oposiciones)[0];
   b.preguntas = b.preguntas.filter(p => opo.leyes.includes(p.ley));
@@ -225,4 +229,5 @@ fetch('banco.json').then(r=>r.json()).then(b => {
   banco = b; $('#oposicion').textContent = opo.nombre;
   $('#actualizado').textContent = `Preguntas revisadas con el texto vigente de cada ley a ${new Date(b.actualizado+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'})}.`;
   inicio();
+  Premium.comprobar().then(() => { if (!sesion) inicio(); });
 });
